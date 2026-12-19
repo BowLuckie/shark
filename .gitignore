@@ -3,7 +3,9 @@ game-save*
 1.xml
 
 release
-build
+/build/index/
+/public/unity-20261201/
 
 *.json
 *.bak
+__pycache__/

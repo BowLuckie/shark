@@ -48,9 +48,18 @@
   // Intercept writes so a new save never lands without the fix.
   var rawSet = Storage.prototype.setItem;
   Storage.prototype.setItem = function (key, value) {
+    if ((key !== "savesData" && key !== "yg_saves") || this !== window.localStorage) {
+      return rawSet.call(this, key, value);
+    }
     var patched = value;
     try {patched = patchKey(key, value);} catch (e) { }
-    return rawSet.call(this, key, patched);
+    try {
+      rawSet.call(this, key, patched);
+    } catch (e) {
+      window.dispatchEvent(new CustomEvent("shark:save-error", {detail: key}));
+      throw e;
+    }
+    window.dispatchEvent(new CustomEvent("shark:saved", {detail: {key: key, value: patched}}));
   };
 
   // Also clean up whatever is already stored.

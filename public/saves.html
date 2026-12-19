@@ -83,7 +83,7 @@
   <h1>Save manager</h1>
   <p class="sub">Named slots, import, export and editing, all kept in your browser.</p>
   <p class="warn">Close any other open game tabs first, or the game may overwrite your changes.</p>
-  <div id="msg"></div>
+  <div id="msg" role="status"></div>
 
   <h2>Slots</h2>
   <section class="panel">
@@ -94,6 +94,12 @@
       <button id="importbtn">Import file as slot</button>
       <input type="file" id="importfile" accept=".txt,.json" hidden>
     </div>
+  </section>
+
+  <h2>Recent backups</h2>
+  <section class="panel">
+    <p>Before you apply edits or restore a save, the manager keeps up to five previous saves in this browser.</p>
+    <div id="backups"></div>
   </section>
 
   <h2>Current save</h2>
@@ -108,7 +114,7 @@
 
   <script>
     (function () {
-      var P = "mod_slot:";
+      var P = "mod_slot:", HISTORY = "shark:backups";
       var $ = function (id) {return document.getElementById(id);};
 
       function msg(t, bad) {
@@ -124,13 +130,57 @@
       }
       function idOf(s) {var o = parse(s); return o && o.idSave !== undefined ? o.idSave : "?";}
 
-      // writes both copies and bumps idSave so the game prefers this one
+      function valid(o) {
+        if (!o || Array.isArray(o) || !Number.isSafeInteger(o.idSave) || o.idSave < 0) return false;
+        var g = typeof o.GameSave === "string" ? parse(o.GameSave) : o.GameSave;
+        return g && typeof g === "object" && !Array.isArray(g) && Object.keys(g).length > 0;
+      }
+
+      function backups() {
+        var list = parse(localStorage.getItem(HISTORY));
+        return Array.isArray(list) ? list.filter(function (b) {return b && valid(parse(b.data));}) : [];
+      }
+
+      function storeSlot(name, data) {
+        if (!name || !valid(parse(data))) {msg("Missing slot name or invalid save.", true); return false;}
+        if (localStorage.getItem(P + name) !== null && !confirm('Overwrite slot "' + name + '"?')) return false;
+        try {localStorage.setItem(P + name, data); return true;}
+        catch (e) {msg("Couldn't store slot: " + e.message, true); return false;}
+      }
+
       function writeSave(o) {
-        var cur = readCurrent();
-        o.idSave = Math.max(+o.idSave || 0, cur ? (+cur.idSave || 0) : 0) + 1;
+        if (!valid(o)) {msg("Expected a save with a numeric idSave and non-empty GameSave.", true); return false;}
+        var old = localStorage.getItem("savesData"), cur = parse(old);
+        var mirror = parse(localStorage.getItem("yg_saves")) || {};
+        var other = parse(mirror.saves && mirror.saves[0]);
+        o.idSave = Math.max(o.idSave, valid(cur) ? cur.idSave : 0, valid(other) ? other.idSave : 0) + 1;
+        if (!Number.isSafeInteger(o.idSave)) {msg("Save ID is too large.", true); return false;}
         var s = JSON.stringify(o);
-        localStorage.setItem("savesData", s);
-        localStorage.setItem("yg_saves", JSON.stringify({saves: [s]}));
+        var previous = localStorage.getItem(HISTORY);
+        var changes = [];
+        if (valid(cur)) {
+          var list = backups();
+          list.unshift({time: Date.now(), data: old});
+          changes.push([HISTORY, JSON.stringify(list.slice(0, 5)), previous]);
+        }
+        changes.push(["savesData", s, old]);
+        changes.push(["yg_saves", JSON.stringify({saves: [s]})]);
+        // localStorage writes are individually atomic, but the pair isn't.
+        var i = 0;
+        try {
+          for (; i < changes.length; i++) localStorage.setItem(changes[i][0], changes[i][1]);
+          return true;
+        } catch (e) {
+          try {
+            while (i > 0) {
+              var row = changes[--i];
+              if (row[2] === null) localStorage.removeItem(row[0]);
+              else localStorage.setItem(row[0], row[2]);
+            }
+            msg("Save failed. Previous data retained: " + e.message, true);
+          } catch (err) {msg("Save and rollback failed. Check your backups.", true);}
+          return false;
+        }
       }
 
       function download(name, saveString) {
@@ -149,7 +199,7 @@
         return b;
       }
 
-      function render() {
+      function render(refreshEditor) {
         var box = $("slots");
         box.textContent = "";
         var names = slotNames();
@@ -164,7 +214,8 @@
             btn("Use", function () {
               var o = parse(localStorage.getItem(P + n));
               if (!o) return msg("Slot is corrupt", true);
-              writeSave(o); render(); msg("Now using \"" + n + "\"");
+              if (!writeSave(o)) return;
+              render(true); msg("Now using \"" + n + "\"");
             }),
             btn("Export", function () {download(n, localStorage.getItem(P + n));}),
             btn("Delete", function () {
@@ -172,8 +223,23 @@
             }));
           box.append(r);
         });
-        var c = readCurrent();
-        $("ed").value = c ? JSON.stringify(c, null, 2) : "";
+        var history = $("backups"), list = backups();
+        history.textContent = list.length ? "" : "No backups yet.";
+        list.forEach(function (b) {
+          var r = document.createElement("div"), label = document.createElement("span");
+          r.className = "row";
+          label.className = "name";
+          label.textContent = new Date(b.time).toLocaleString() + " (id " + idOf(b.data) + ")";
+          r.append(label, btn("Restore", function () {
+            if (!writeSave(parse(b.data))) return;
+            render(true); msg("Backup restored.");
+          }), btn("Export", function () {download("backup-" + b.time, b.data);}));
+          history.appendChild(r);
+        });
+        if (refreshEditor) {
+          var c = readCurrent();
+          $("ed").value = c ? JSON.stringify(c, null, 2) : "";
+        }
       }
 
       $("saveslot").onclick = function () {
@@ -181,7 +247,7 @@
         var cur = localStorage.getItem("savesData");
         if (!n) return msg("Enter a slot name", true);
         if (!cur) return msg("No current save to store", true);
-        localStorage.setItem(P + n, cur);
+        if (!storeSlot(n, cur)) return;
         $("slotname").value = "";
         render(); msg("Saved slot \"" + n + "\"");
       };
@@ -196,9 +262,10 @@
           else if (d && d.idSave !== undefined) o = d;                        // bare save object
           if (!o) return msg("Not a recognised save file", true);
           var n = f.name.replace(/\.[^.]*$/, "");
-          localStorage.setItem(P + n, JSON.stringify(o));
+          if (!storeSlot(n, JSON.stringify(o))) return;
           render(); msg("Imported as slot \"" + n + "\" (use it with the Use button)");
-        }).finally(function () {inp.value = "";});
+        }).catch(function (e) {msg("Import failed: " + e.message, true);})
+          .finally(function () {inp.value = "";});
       };
 
       $("export").onclick = function () {
@@ -209,11 +276,12 @@
       $("apply").onclick = function () {
         var o = parse($("ed").value);
         if (!o) return msg("Invalid JSON, nothing written", true);
-        writeSave(o); render(); msg("Applied. idSave is now " + readCurrent().idSave);
+        if (!writeSave(o)) return;
+        render(true); msg("Applied. idSave is now " + readCurrent().idSave);
       };
-      $("reload").onclick = function () {render(); msg("Reloaded");};
+      $("reload").onclick = function () {render(true); msg("Reloaded");};
 
-      render();
+      render(true);
     })();
   </script>
 

@@ -61,15 +61,14 @@
     The original page for this game was built for an ad-supported portal and
     depended on that portal's SDK. You can find the original game page <a
       href="https://yandex.com/games/app/shrek-my-neighbor-569232">here</a>
-    but be warned it is full of ads and bloat. You can also find the games wasm and original
-    launcher code <a href="https://github.com/ertemr33/heyenarge">here</a>. This is a stripped-down replacement for that
-    page. It loads the same game, answers the SDK calls locally, and leaves out
-    the ad popup.
+    and the <a href="https://github.com/ertemr33/heyenarge">October launcher</a>
+    on GitHub. This wrapper runs the December 1, 2026 build and answers SDK calls locally.
   </p>
 
   <h2>What it does</h2>
   <ul>
-    <li>Loads the game builds from a CDN, pinned to one commit so the files never change under it.</li>
+    <li>Loads the WebAssembly module, game data, framework and Unity loader from this site.</li>
+    <li>Press <code>Shift+M</code> to customize the HUD or change player speed. Speed changes affect the running game and leave the WebAssembly file unchanged.</li>
     <li>Provides a local stand-in for the platform SDK, so the game starts without the portal.</li>
     <li>Removes the page's ad overlay, and sets the game's own ad-free flag in your save on load.</li>
     <li>Includes a save manager for named slots, import, export and editing.</li>
@@ -77,8 +76,6 @@
 
   <h2>What it doesn't do</h2>
   <ul>
-    <li>It does not host the game. No game files are in this repository.</li>
-    <li>It does not change the game's code or assets. Everything in-game is as the developer made it.</li>
     <li>There is no cloud sync, account or leaderboard. Those calls are answered with empty results.</li>
   </ul>
 
@@ -111,16 +108,14 @@
     <code>localStorage</code> and never leaves your device.
   </p>
   <p>
-    The page is hosted on GitHub Pages and the game files load from jsDelivr.
-    Both can see your IP address as a normal part of serving a web page, and are
-    governed by their own privacy policies.
+    The site host and Google Fonts can see your IP address when your browser requests files.
   </p>
 
   <h2>Legal</h2>
   <p>
     Shrek: My Neighbor belongs to Anegelator Games and Unity belongs to Unity
     Technologies. This project is not affiliated with or endorsed by either.
-    No game files are hosted here. The wrapper and save manager are &copy; 2026
+    The bundled WebAssembly module belongs to the game developer. The wrapper and save manager are &copy; 2026
     Bowie Luckie, released under the MIT license.
   </p>
   <p>
