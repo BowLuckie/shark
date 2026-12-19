@@ -1,6 +1,6 @@
 # Shark — December WebGL build
 
-Run `just` to install the pinned December 1, 2026 Unity build and start the
+Run `make` to install the pinned December 1, 2026 Unity build and start the
 local server. Alternatively, from the project root:
 
 ```sh
