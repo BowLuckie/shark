@@ -1,0 +1,1857 @@
+file	component_id	script	object_id	object_name	enabled
+sharedassets0.assets	906	InfoYG	0	InfoYG	1
+sharedassets0.assets	907	ItemDataAsset	0	BeeSpray	1
+sharedassets0.assets	908	ItemDataAsset	0	BlueKey	1
+sharedassets0.assets	909	ItemDataAsset	0	Bottle	1
+sharedassets0.assets	910	ItemDataAsset	0	BottleWithFirefly	1
+sharedassets0.assets	911	ItemDataAsset	0	BottleWithFly	1
+sharedassets0.assets	912	ItemDataAsset	0	Brilliant	1
+sharedassets0.assets	913	ItemDataAsset	0	CraftLever	1
+sharedassets0.assets	914	ItemDataAsset	0	Crowbar	1
+sharedassets0.assets	915	ItemDataAsset	0	Gear2	1
+sharedassets0.assets	916	ItemDataAsset	0	GoldRing	1
+sharedassets0.assets	917	ItemDataAsset	0	GreenKey	1
+sharedassets0.assets	918	ItemDataAsset	0	IceCube	1
+sharedassets0.assets	919	ItemDataAsset	0	Izumrud	1
+sharedassets0.assets	920	ItemDataAsset	0	LeverPartsGroup	1
+sharedassets0.assets	921	ItemDataAsset	0	Magnet	1
+sharedassets0.assets	922	ItemDataAsset	0	MetallLever	1
+sharedassets0.assets	923	ItemDataAsset	0	PurpleKey	1
+sharedassets0.assets	924	ItemDataAsset	0	RedKey	1
+sharedassets0.assets	925	ItemDataAsset	0	Rubin	1
+sharedassets0.assets	926	ItemDataAsset	0	UpDoorKey	1
+sharedassets0.assets	927	ItemDataAsset	0	VentPipe	1
+sharedassets0.assets	928	ItemDataAsset	0	YellowKey	1
+sharedassets0.assets	929	ItemDataAsset	0	Клей	1
+sharedassets0.assets	930	ItemDataAsset	0	Сапфир	1
+sharedassets0.assets	931	ItemDataAsset	0	Удочка	1
+sharedassets0.assets	932	ItemDataAsset	0	УдочкаВеревкаMagnet	1
+sharedassets0.assets	933	ItemDataAsset	0	Циркон	1
+sharedassets0.assets	934	TextTranslationAsset	0	MainTranslation	1
+sharedassets0.assets	935	InteractiveObjectSoundAsset	0	Baker	1
+sharedassets0.assets	936	InteractiveObjectSoundAsset	0	Bottle	1
+sharedassets0.assets	937	InteractiveObjectSoundAsset	0	BottleSlot	1
+sharedassets0.assets	938	InteractiveObjectSoundAsset	0	FireflyPick	1
+sharedassets0.assets	939	InteractiveObjectSoundAsset	0	GearSet	1
+sharedassets0.assets	940	InteractiveObjectSoundAsset	0	Item	1
+sharedassets0.assets	941	InteractiveObjectSoundAsset	0	Key	1
+sharedassets0.assets	942	InteractiveObjectSoundAsset	0	KeyLocker	1
+sharedassets0.assets	943	InteractiveObjectSoundAsset	0	Runes	1
+sharedassets0.assets	944	InteractiveObjectSoundAsset	0	Safe	1
+sharedassets0.assets	945	InteractiveObjectSoundAsset	0	SwitcherIron	1
+sharedassets0.assets	946	InteractiveObjectSoundAsset	0	WoodDoor	1
+sharedassets0.assets	947	InteractiveObjectSoundAsset	0	Wooden	1
+sharedassets0.assets	948	InteractiveObjectSoundAsset	0	Камень	1
+sharedassets0.assets	949	InteractiveObjectSoundAsset	0	DefaultInteractiveAsset	1
+sharedassets0.assets	951	MovebleItem	712	Ice cube	1
+sharedassets0.assets	952	MovebleItem	680	Циркон	1
+sharedassets0.assets	953	MovebleItem	716	UpDoorKey	1
+sharedassets0.assets	954	MovebleItem	683	BeeSpray	1
+sharedassets0.assets	955	MovebleItem	678	Pipe	1
+sharedassets0.assets	956	MovebleItem	689	BottleWithFirefly	1
+sharedassets0.assets	957	MovebleItem	711	Izumrud	1
+sharedassets0.assets	958	MovebleItem	672	Удочка	1
+sharedassets0.assets	959	MovebleItem	675	LeverPartGroup	1
+sharedassets0.assets	960	MovebleItem	718	Brilliant	1
+sharedassets0.assets	961	MovebleItem	706	Bottle	1
+sharedassets0.assets	963	OpenSceneAnimation	687	Открытие сцены	1
+sharedassets0.assets	966	MovebleItem	676	MetalLever	1
+sharedassets0.assets	967	MovebleItem	681	Gear2	1
+sharedassets0.assets	968	MovebleItem	697	Rubin	1
+sharedassets0.assets	969	MovebleItem	708	Crowbar	1
+sharedassets0.assets	970	MovebleItem	688	Удочка С веревкой магнит	1
+sharedassets0.assets	971	MovebleItem	707	Сапфир	1
+sharedassets0.assets	972	MovebleItem	715	Клей	1
+sharedassets0.assets	973	MovebleItem	690	KeyYELLOW	1
+sharedassets0.assets	974	MovebleItem	691	KeyBlue	1
+sharedassets0.assets	975	MovebleItem	692	KeyRED	1
+sharedassets0.assets	976	MovebleItem	693	KeyGREEN	1
+sharedassets0.assets	977	MovebleItem	694	KeyPURPLE	1
+sharedassets0.assets	978	MovebleItem	714	BottleWithFly	1
+sharedassets0.assets	979	MovebleItem	717	Magnet	1
+sharedassets0.assets	980	MovebleItem	669	CraftLever	1
+sharedassets0.assets	981	MovebleItem	684	GoldRing	1
+level0	5436	ViewingAdsYG	661	YandexGame	1
+level0	5476	YandexGame	661	YandexGame	1
+level0	5512	NeedItemEvent	1	Trigger	1
+level0	5513	TextMeshProUITranslation	3	Text (TMP)	1
+level0	5514	PositionAnimation	4	mesh	1
+level0	5515	ParticleSpawnRegion	5	Kamish	1
+level0	5518	ParticleSpawnRegion	8	Grass (27)	1
+level0	5519	DifficultViewIcon	10	CurrentGameInfo	1
+level0	5523	ParticleSpawnRegion	11	Grass (48)	1
+level0	5524	ParticleSpawnRegion	13	Kamish (15)	1
+level0	5525	ParticleSpawnRegion	15	Grass (54)	1
+level0	5526	ParticleSpawnRegion	16	Kamish (14)	1
+level0	5527	ParticleSpawnRegion	17	Kamish (11)	1
+level0	5529	TextMeshProUITranslation	19	Text (TMP)	1
+level0	5531	GameObjectIsActiveSaveLoad	1061	Плоскость.001	1
+level0	5533	ParticleSpawnRegion	27	Grass (3)	1
+level0	5535	EventHelperPlayerRaycast	1195	Door.011	1
+level0	5536	ParticleSpawnRegion	34	Grass (13)	1
+level0	5537	ParticleSpawnRegion	36	Grass (45)	1
+level0	5538	ParticleSpawnRegion	37	Grass (69)	1
+level0	5539	ParticleSpawnRegion	38	Grass (18)	1
+level0	5540	ParticleSpawnRegion	39	Grass (43)	1
+level0	5541	ParticleSpawnRegion	40	Grass (23)	1
+level0	5542	ParticleSpawnRegion	46	Grass (18)	1
+level0	5543	ParticleSpawnRegion	47	Grass (65)	1
+level0	5544	ParticleSpawnRegion	48	Grass (35)	1
+level0	5545	ParticleSpawnRegion	49	Grass (62)	1
+level0	5546	ParticleSpawnRegion	50	Grass (17)	1
+level0	5547	LockWithPictures	528	QuestClockBox	1
+level0	5552	ParticleSpawnRegion	62	Grass (2)	1
+level0	5553	ParticleSpawnRegion	65	Grass (28)	1
+level0	5554	TextMeshProUITranslation	66	Text (TMP)	1
+level0	5557	ParticleSpawnRegion	71	Grass (56)	1
+level0	5562	DollyTrackHandler	75	Vagon move card	1
+level0	5564	ParticleSpawnRegion	79	Grass (47)	1
+level0	5566	ParticleSpawnRegion	81	Grass (34)	1
+level0	5567	ParticleSpawnRegion	82	Grass (1)	1
+level0	5568	ParticleSpawnRegion	87	Grass (30)	1
+level0	5569	ParticleSpawnRegion	88	Grass (42)	1
+level0	5570	GameObjectIsActiveSaveLoad	455	Плоскость.003	1
+level0	5571	ParticleSpawnRegion	90	Kamish (12)	1
+level0	5572	EventHelperPlayerRaycast	1021	Door.005	1
+level0	5573	ParticleSpawnRegion	92	Grass (36)	1
+level0	5576	BackgroundMusicController	97	AUDIO ENVIR	1
+level0	5577	ParticleSpawnRegion	99	Grass (20)	1
+level0	5582	ParticleSpawnRegion	101	Grass (58)	1
+level0	5583	TextMeshProUITranslation	1164	Text (TMP)	1
+level0	5585	ParticleSpawnRegion	104	Grass (21)	1
+level0	5586	GameObjectIsActiveSaveLoad	105	HaveRing	1
+level0	5588	ParticleSpawnRegion	109	Grass (1)	1
+level0	5589	ParticleSpawnRegion	110	Grass (53)	1
+level0	5592	ParticleSpawnRegion	119	Kamish (18)	1
+level0	5594	ParticleSpawnRegion	123	Kamish (16)	1
+level0	5595	ParticleSpawnRegion	124	Grass (5)	1
+level0	5596	AngleChangeAnimator	125	Room-c	1
+level0	5597	AngleChangerSaveHandler	125	Room-c	1
+level0	5598	ParticleSpawnRegion	126	Grass (21)	1
+level0	5599	ParticleSpawnRegion	127	Grass (59)	1
+level0	5600	EventHelperPlayerRaycast	1524	DoorDealog	1
+level0	5601	DealoguePushHelper	1524	DoorDealog	1
+level0	5602	EventCycleHelper	1524	DoorDealog	1
+level0	5603	AngleChangeAnimator	128	Lader1	1
+level0	5608	ParticleSpawnRegion	136	Kamish (10)	1
+level0	5609	ParticleSpawnRegion	137	Grass (31)	1
+level0	5610	EventCycleHelper	138	WoodMoveLadder	1
+level0	5611	ParticleSpawnRegion	139	Kamish (9)	1
+level0	5612	ParticleSpawnRegion	141	Grass (29)	1
+level0	5613	ParticleSpawnRegion	144	Grass (19)	1
+level0	5614	TextMeshProUITranslation	147	Text (TMP)	1
+level0	5615	ParticleSpawnRegion	149	Grass (63)	1
+level0	5616	ParticleSpawnRegion	150	Grass (37)	1
+level0	5617	ParticleSpawnRegion	157	Grass (40)	1
+level0	5621	ParticleSpawnRegion	161	Grass (20)	1
+level0	5622	TextMeshProUITranslation	165	Text (TMP)	1
+level0	5626	ParticleSpawnRegion	168	Grass (24)	1
+level0	5627	ParticleSpawnRegion	169	Grass (46)	1
+level0	5628	ParticleSpawnRegion	171	Grass (11)	1
+level0	5630	MainMenuController	176	MENU	1
+level0	5631	ADBlocker	176	MENU	1
+level0	5632	ParticleSpawnRegion	178	Kamish (13)	1
+level0	5633	ParticleSpawnRegion	179	Grass (10)	1
+level0	5634	AngleChangeAnimator	180	Room	1
+level0	5635	AngleChangerSaveHandler	180	Room	1
+level0	5636	ParticleSpawnRegion	182	Grass (17)	1
+level0	5637	ParticalController	186	ParticalController	1
+level0	5640	AngleChangeAnimator	189	Door	1
+level0	5645	ParticleSpawnRegion	195	Grass (14)	1
+level0	5646	TextMeshProUITranslation	196	Text (TMP)	1
+level0	5647	ParticleSpawnRegion	197	Grass (23)	1
+level0	5648	ParticleSpawnRegion	198	Grass (57)	1
+level0	5649	ParticleSpawnRegion	199	Grass (22)	1
+level0	5650	EventCycleHelper	1199	Handler-c	1
+level0	5651	ParticleSpawnRegion	200	Grass (60)	1
+level0	5652	ParticleSpawnRegion	201	Grass (6)	1
+level0	5657	TextMeshProUITranslation	206	TAG	1
+level0	5658	ParticleSpawnRegion	207	Grass (67)	1
+level0	5659	TextMeshProUITranslation	208	Text (TMP)	1
+level0	5660	AngleChangerSaveHandler	527	Door	1
+level0	5661	EventHelperPlayerRaycast	527	Door	1
+level0	5662	AngleChangeAnimator	527	Door	1
+level0	5663	ParticleSpawnRegion	209	Grass (55)	1
+level0	5664	ParticleSpawnRegion	210	Kamish (3)	1
+level0	5665	ParticleSpawnRegion	211	Grass (44)	1
+level0	5666	ParticleSpawnRegion	212	Grass (26)	1
+level0	5667	ParticleSpawnRegion	215	Grass (2)	1
+level0	5671	ParticleSpawnRegion	218	Grass (33)	1
+level0	5672	ParticleSpawnRegion	219	Kamish (2)	1
+level0	5673	ParticleSpawnRegion	220	Grass (22)	1
+level0	5677	ParticleSpawnRegion	222	Grass (49)	1
+level0	5678	TextMeshProUITranslation	225	Text (TMP)	1
+level0	5679	ParticleSpawnRegion	226	Grass (71)	1
+level0	5680	ParticleSpawnRegion	228	Kamish (1)	1
+level0	5681	ParticleSpawnRegion	229	Grass (38)	1
+level0	5687	ParticleSpawnRegion	233	Kamish (19)	1
+level0	5690	ParticleSpawnRegion	235	Kamish (8)	1
+level0	5692	ParticleSpawnRegion	237	Grass	1
+level0	5693	ParticleSpawnRegion	238	Kamish (6)	1
+level0	5694	EventHelperPlayerRaycast	242	Door	1
+level0	5695	AngleChangeAnimator	242	Door	1
+level0	5696	EventHelperPlayerRaycast	1060	Door.009	1
+level0	5697	GameObjectIsActiveSaveLoad	926	Плоскость.002	1
+level0	5698	ParticleSpawnRegion	245	Grass (64)	1
+level0	5699	ParticleSpawnRegion	248	Grass (68)	1
+level0	5700	ParticleSpawnRegion	249	Grass (50)	1
+level0	5701	ParticleSpawnRegion	250	Grass (41)	1
+level0	5702	GameObjectEventHandler	492	Idle	1
+level0	5703	AnimatorChangeStateHandler	492	Idle	1
+level0	5704	ParticleSpawnRegion	254	Grass	1
+level0	5705	ParticleSpawnRegion	255	Grass (12)	1
+level0	5706	ParticleSpawnRegion	262	Grass (51)	1
+level0	5710	ParticleSpawnRegion	267	Grass (8)	1
+level0	5711	ParticleSpawnRegion	271	Grass (7)	1
+level0	5713	ParticleSpawnRegion	275	Grass (61)	1
+level0	5714	ParticleSpawnRegion	282	Grass (24)	1
+level0	5715	ParticleSpawnRegion	283	Grass (16)	1
+level0	5716	TextMeshProUITranslation	284	Text (TMP)	1
+level0	5717	ParticleSpawnRegion	285	Grass (4)	1
+level0	5719	PlayerMovePlatformTrigger	288	PlayerTrigger	1
+level0	5720	ParticleSpawnRegion	290	Kamish (7)	1
+level0	5721	InteractiveLinker	815	Куб	1
+level0	5722	ParticleSpawnRegion	291	Grass (15)	1
+level0	5723	ItemSpawnHelper	292	RingSpawner	1
+level0	5724	EventHelperPlayerRaycast	523	Door.007	1
+level0	5725	ParticleSpawnRegion	295	Kamish (5)	1
+level0	5726	ParticleSpawnRegion	297	Grass (3)	1
+level0	5727	ParticleSpawnRegion	299	Kamish (17)	1
+level0	5728	RewardPanelController	300	Rewards	1
+level0	5732	ParticleSpawnRegion	301	Grass (52)	1
+level0	5733	ParticleSpawnRegion	302	Grass (25)	1
+level0	5734	TextMeshProUITranslation	303	Text (TMP)	1
+level0	5735	ParticleSpawnRegion	305	Grass (9)	1
+level0	5737	AngleChangeAnimator	308	Lader2	1
+level0	5738	ParticleSpawnRegion	312	Grass (70)	1
+level0	5739	ParticleSpawnRegion	313	Grass (32)	1
+level0	5740	ParticleSpawnRegion	315	Grass (19)	1
+level0	5741	ParticleSpawnRegion	316	Kamish (4)	1
+level0	5747	NeedItemEvent	319	NeedVentelTrigger	1
+level0	5748	ParticleSpawnRegion	320	Grass (66)	1
+level0	5749	ParticleSpawnRegion	325	Grass (39)	1
+level0	5750	LockerObject	650	DoorLocker (2)	1
+level0	5752	DoorObject	380	WoodDoor2 (1)	1
+level0	5753	DoorObject	381	WoodDoor2 (2)	1
+level0	5755	GameObjectIsActiveSaveLoad	637	Brilliant (5)-c	1
+level0	5763	AngleChangeAnimator	648	Gear1	1
+level0	5766	EventCycleHelper	751	ReloadDelay-c-c-c-c	1
+level0	5768	TextMeshProUITranslation	1307	Text (TMP)	1
+level0	5770	AngleChangeAnimator	1527	Gear2	1
+level0	5771	AndroidBlackScreenFix	1045	GameController	1
+level0	5776	AngleChangeAnimator	844	hand-c-c-c	1
+level0	5777	EventCycleHelper	945	ReloadDelay-c-c-c	1
+level0	5778	TextMeshProUITranslation	813	Text (TMP)	1
+level0	5779	TextMeshProUITranslation	525	Text (TMP)	1
+level0	5784	AngleChangeAnimator	720	door	1
+level0	5785	EventHelperPlayerRaycast	1205	Door	1
+level0	5788	TextMeshProUITranslation	1245	Text (TMP)	1
+level0	5793	ItemSpawnHelper	1103	DropBottle-c-c-c	1
+level0	5794	GameObjectIsActiveSaveLoad	1346	FireflyON-c-c-c-c	1
+level0	5797	OffAdsForRewardController	855	OFF_ADS_FOR_REWARD	1
+level0	5802	InteractiveLinker	1629	Cube.001-c-c-c-c-c-c-c-c-c-c	1
+level0	5804	EventHelperWithNPCTrigger	1165	ShrekTrigger	1
+level0	5806	GameObjectIsActiveSaveLoad	1442	Сапфир	1
+level0	5812	AngleChangerSaveHandler	1629	Cube.001-c-c-c-c-c-c-c-c-c-c	1
+level0	5813	AngleChangerSaveHandler	1296	door	1
+level0	5815	NeedItemEvent	1468	TriggerTakeFirefly	1
+level0	5816	NeedItemEvent	1467	TriggerTakeFirefly	1
+level0	5817	TextMeshProUITranslation	440	Text (TMP)	1
+level0	5819	GameObjectIsActiveSaveLoad	1512	Off-c-c-c	1
+level0	5820	GameObjectIsActiveSaveLoad	1511	Off-c-c-c	1
+level0	5821	GameObjectIsActiveSaveLoad	1513	Off-c-c	1
+level0	5822	ParticleSpawnRegion	513	SpawnFireParticle	1
+level0	5823	ParticleSpawnRegion	514	SpawnFireParticle	1
+level0	5824	ParticleSpawnRegion	516	SpawnFireParticle	1
+level0	5825	ParticleSpawnRegion	515	SpawnFireParticle	1
+level0	5826	ParticleSpawnRegion	517	SpawnFireParticle	1
+level0	5827	ParticleSpawnRegion	518	SpawnFireParticle	1
+level0	5828	ParticleSpawnRegion	520	SpawnFireParticle	1
+level0	5829	ParticleSpawnRegion	519	SpawnFireParticle	1
+level0	5830	ParticleSpawnRegion	521	SpawnFireParticle	1
+level0	5833	AngleChangerSaveHandler	808	angle	1
+level0	5835	GameObjectIsActiveSaveLoad	708	LeverOff	1
+level0	5836	PositionAnimationSaveHandler	767	MetallLader	1
+level0	5837	TextMeshProUITranslation	586	Text (TMP)	1
+level0	5838	TextMeshProUITranslation	1242	Text (TMP)	1
+level0	5840	SetMaterialHandler	1161	IndecatorLight	1
+level0	5842	AngleChangerSaveHandler	891	Handler	1
+level0	5843	AngleChangeAnimator	1138	WoodDoor2	1
+level0	5845	MovebleItem	1342	Gear2	1
+level0	5846	MovebleItem	834	Удочка	1
+level0	5849	NeedItemEvent	894	Cube	1
+level0	5850	Ladder	1492	sm_ladder	1
+level0	5851	GameObjectIsActiveSaveLoad	1395	ReloadDelay-c	1
+level0	5854	TelegramLinkHelp	1317	Telegram	1
+level0	5855	GameObjectIsActiveSaveLoad	582	stick-c	1
+level0	5856	GameObjectIsActiveSaveLoad	579	stick-c-c-c-c	1
+level0	5857	GameObjectIsActiveSaveLoad	581	stick-c-c-c	1
+level0	5858	GameObjectIsActiveSaveLoad	580	stick-c-c-c-c-c	1
+level0	5859	GameObjectIsActiveSaveLoad	584	stick-c-c-c-c-c-c-c	1
+level0	5860	GameObjectIsActiveSaveLoad	583	stick	1
+level0	5861	GameObjectIsActiveSaveLoad	585	stick-c-c-c-c-c-c	1
+level0	5862	PlayerTriggerEventHelper	1443	EatTrigger	1
+level0	5864	AngleChangeAnimator	1422	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	5865	AngleChangeAnimator	1419	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	5866	AngleChangeAnimator	1418	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	5867	AngleChangeAnimator	1421	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	5868	AngleChangeAnimator	1420	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	5870	EventHelperWithNPCTrigger	1530	ShrekTrigger	1
+level0	5871	EventHelperWithNPCTrigger	1531	ShrekTrigger	1
+level0	5873	EventCycleHelper	799	BlackScreen	1
+level0	5875	HelpButtonUI	1450	HelpButton (12)	1
+level0	5877	GameObjectEventHandler	649	BottleOn-c	1
+level0	5878	ADShowTimer	676	ADSShow	1
+level0	5879	DoorObject	811	Door	1
+level0	5880	ItemSpawnHelper	1091	DropBottle-c-c-c-c-c-c	1
+level0	5881	ItemSpawnHelper	1089	DropBottle-c-c-c-c-c-c-c	1
+level0	5882	ItemSpawnHelper	1090	DropBottle-c-c-c-c	1
+level0	5884	InteractiveLinker	1138	WoodDoor2	1
+level0	5887	TextMeshProUITranslation	1620	Text (TMP)	1
+level0	5888	DoorObject	884	WoodDoor (1)	1
+level0	5889	DoorObject	883	WoodDoor (1)	1
+level0	5890	DoorObject	882	WoodDoor (4)	1
+level0	5891	DoorObject	881	WoodDoor (4)	1
+level0	5892	DoorObject	879	WoodDoor (4)	1
+level0	5893	DoorObject	880	WoodDoor	1
+level0	5894	DoorObject	878	WoodDoor (1)	1
+level0	5895	DoorObject	877	WoodDoor (4)	1
+level0	5896	DoorObject	876	WoodDoor	1
+level0	5897	DoorObject	875	WoodDoor (2)	1
+level0	5898	DoorObject	873	WoodDoor (3)	1
+level0	5899	DoorObject	874	WoodDoor (4)	1
+level0	5900	GameObjectIsActiveSaveLoad	934	Brilliant (1)-c	1
+level0	5901	LangSwitchPanel	754	LangPanel	1
+level0	5902	EventHelperPlayerRaycast	915	Cube.002	1
+level0	5903	HelpButtonUI	1445	HelpButton (3)	1
+level0	5905	AngleChangeAnimator	743	hand-c-c-c-c-c	1
+level0	5906	AngleChangeAnimator	742	hand-c	1
+level0	5907	AngleChangeAnimator	745	hand-c-c	1
+level0	5908	AngleChangeAnimator	744	hand-c-c-c-c	1
+level0	5909	MovebleItem	1508	UpDoorKey (2)	1
+level0	5911	GameObjectIsActiveSaveLoad	751	ReloadDelay-c-c-c-c	1
+level0	5913	ItemSpawnHelper	1274	DropBottle-c-c	1
+level0	5914	ItemSpawnHelper	1275	DropBottle-c	1
+level0	5916	HelpUIPanelController	904	HELP Panel	1
+level0	5918	HelpButtonUI	1624	HelpButton (1)	1
+level0	5920	LockerObject	362	DoorLocker	1
+level0	5921	AngleChangerSaveHandler	1138	WoodDoor2	1
+level0	5931	GameObjectIsActiveSaveLoad	1506	NoHand-c-c-c-c-c	1
+level0	5932	GameObjectIsActiveSaveLoad	1507	NoHand-c	1
+level0	5933	GameObjectIsActiveSaveLoad	1505	NoHand-c-c	1
+level0	5934	GameObjectIsActiveSaveLoad	1504	NoHand-c-c-c-c	1
+level0	5935	NeedItemEvent	1288	Collider	1
+level0	5940	GameController	1045	GameController	1
+level0	5941	SceneLoadHelper	540	Переход между сценами	1
+level0	5943	NeedItemEvent	747	BottleTrigger	1
+level0	5947	EventHelperPlayerRaycast	844	hand-c-c-c	1
+level0	5949	AngleChangeAnimator	1296	door	1
+level0	5950	TextMeshProUITranslation	707	Text (TMP)	1
+level0	5951	TextMeshProUITranslation	843	Text (TMP)	1
+level0	5952	GameObjectIsActiveSaveLoad	1227	Brilliant (3)-c	1
+level0	5955	RotatePictures	369	Pictures (2)	1
+level0	5956	TextMeshProUITranslation	1453	Text (TMP)	1
+level0	5957	NeedItemEvent	641	NoHand	1
+level0	5959	NeedItemEvent	1592	SetGear2Trigger	1
+level0	5960	EventHelperPlayerRaycast	887	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	5962	AngleChangeAnimator	808	angle	1
+level0	5966	TextMeshProUITranslation	371	Text (TMP)	1
+level0	5970	UniversalFadeScript	740	black	1
+level0	5971	GameObjectIsActiveSaveLoad	1049	hand	1
+level0	5977	NeedItemEvent	1181	TriggerTakeFirefly	1
+level0	5978	AngleChangerSaveHandler	887	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	5979	AngleChangeAnimator	766	Cube.001-c-c-c-c-c-c-c	1
+level0	5980	AngleChangeAnimator	765	Cube.001-c-c-c-c-c-c-c-c-c-c-c	1
+level0	5981	AngleChangeAnimator	762	Cube.001-c-c-c-c-c-c-c-c-c	1
+level0	5982	AngleChangeAnimator	763	Cube.001-c	1
+level0	5983	AngleChangeAnimator	764	Cube.001	1
+level0	5984	AngleChangeAnimator	760	Cube.001-c-c	1
+level0	5985	AngleChangeAnimator	761	Cube.001-c-c-c-c	1
+level0	5986	AngleChangeAnimator	758	Cube.001-c-c-c-c-c-c	1
+level0	5987	AngleChangeAnimator	759	Cube.001-c-c-c-c-c-c-c-c	1
+level0	5988	AngleChangeAnimator	756	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	5989	AngleChangeAnimator	757	Cube.001-c-c-c-c-c	1
+level0	5990	AngleChangeAnimator	755	Cube.001-c-c-c	1
+level0	5992	GameObjectIsActiveSaveLoad	1008	BottleOn-c-c	1
+level0	5993	GameObjectIsActiveSaveLoad	1007	BottleOn-c-c-c	1
+level0	5994	GameObjectIsActiveSaveLoad	1006	BottleOn-c-c-c	1
+level0	6001	Ladder	1127	sm_ladder	1
+level0	6002	Ladder	1128	sm_ladder	1
+level0	6003	Ladder	1126	sm_ladder	1
+level0	6007	TextMeshProUITranslation	734	Text (TMP)	1
+level0	6009	HelpButtonUI	1337	HelpButton (10)	1
+level0	6010	NeedItemEvent	1519	TriggerTakeFirefly	1
+level0	6011	GameObjectIsActiveSaveLoad	773	stick-c-c-c-c-c-c-c-c	1
+level0	6013	EventHelperPlayerRaycast	1006	BottleOn-c-c-c	1
+level0	6014	EventHelperPlayerRaycast	1007	BottleOn-c-c-c	1
+level0	6015	EventHelperPlayerRaycast	1008	BottleOn-c-c	1
+level0	6016	TextMeshProUITranslation	431	Text (TMP)	1
+level0	6017	TextMeshProUITranslation	1101	Вы проиграли!	1
+level0	6019	PositionAnimation	1172	LaderMove	1
+level0	6020	GameObjectIsActiveSaveLoad	889	stick-c-c	1
+level0	6022	EventTriggerWithMoveItem	1443	EatTrigger	1
+level0	6026	GameObjectIsActiveSaveLoad	945	ReloadDelay-c-c-c	1
+level0	6027	ParticleSpawnRegion	1359	SpawnFireParticle	1
+level0	6028	ParticleSpawnRegion	1358	SpawnFireParticle	1
+level0	6029	ParticleSpawnRegion	1356	SpawnFireParticle	1
+level0	6030	ParticleSpawnRegion	1357	SpawnFireParticle	1
+level0	6031	ParticleSpawnRegion	1355	SpawnFireParticle	1
+level0	6032	ParticleSpawnRegion	1354	SpawnFireParticle	1
+level0	6033	ParticleSpawnRegion	1352	SpawnFireParticle	1
+level0	6034	ParticleSpawnRegion	1353	SpawnFireParticle	1
+level0	6035	ParticleSpawnRegion	1351	SpawnFireParticle	1
+level0	6036	MovebleItem	538	LeverPartGroup-c	1
+level0	6039	GameObjectIsActiveSaveLoad	1093	ReloadDelay-c	1
+level0	6040	GameObjectIsActiveSaveLoad	1092	ReloadDelay-c-c	1
+level0	6043	HelpButtonUI	866	HelpButton (4)	1
+level0	6045	ParticleSpawnRegion	426	SpawnFireParticle	1
+level0	6047	TextMeshProUITranslation	1001	Text (TMP)	1
+level0	6049	MovebleItem	839	Crowbar	1
+level0	6053	GameObjectIsActiveSaveLoad	1449	LeverOnPoint	1
+level0	6054	InteractiveLinker	539	door-c	1
+level0	6056	MovebleItem	1594	Brilliant (1)	1
+level0	6057	MovebleItem	1595	Brilliant (3)	1
+level0	6058	MovebleItem	1596	Brilliant (4)	1
+level0	6059	MovebleItem	1597	Brilliant (2)	1
+level0	6060	MovebleItem	1599	Brilliant (6)	1
+level0	6061	MovebleItem	1598	Brilliant (5)	1
+level0	6062	GameObjectIsActiveSaveLoad	1425	NoHand-c-c-c	1
+level0	6066	LockerObject	699	DoorLocker (1)	1
+level0	6067	LockerObject	700	DoorLocker (2)	1
+level0	6068	LockerObject	701	DoorLocker (1)	1
+level0	6069	LockerObject	702	DoorLocker (4)	1
+level0	6070	LockerObject	705	DoorLocker (5)	1
+level0	6071	LockerObject	704	DoorLocker	1
+level0	6072	LockerObject	703	DoorLocker (5)	1
+level0	6074	ParticleSpawnRegion	596	SpawnFireParticle	1
+level0	6075	ParticleSpawnRegion	597	SpawnFireParticle	1
+level0	6076	ParticleSpawnRegion	595	SpawnFireParticle	1
+level0	6077	ParticleSpawnRegion	591	SpawnFireParticle	1
+level0	6078	ParticleSpawnRegion	594	SpawnFireParticle	1
+level0	6079	ParticleSpawnRegion	592	SpawnFireParticle	1
+level0	6080	ParticleSpawnRegion	593	SpawnFireParticle	1
+level0	6081	ParticleSpawnRegion	590	SpawnFireParticle	1
+level0	6082	ParticleSpawnRegion	589	SpawnFireParticle	1
+level0	6084	ItemSpawnHelper	1567	DropBottle-c	1
+level0	6085	TextMeshProUITranslation	1186	Text (TMP)	1
+level0	6086	HelpButtonUI	1141	HelpButton (6)	1
+level0	6088	MovebleItem	1185	Bottle (2)	1
+level0	6089	MovebleItem	1184	Bottle-c	1
+level0	6090	MovebleItem	1182	Bottle (1)-c	1
+level0	6091	MovebleItem	1183	Bottle (1)	1
+level0	6093	HelpButtonUI	1196	HelpButton (15)	1
+level0	6095	MovebleItem	1223	Ice cube	1
+level0	6100	TextMeshProUITranslation	1170	Text (TMP)	1
+level0	6102	AngleChangeAnimator	915	Cube.002	1
+level0	6103	LockerObject	812	Locker	1
+level0	6105	EventHelperPlayerRaycast	745	hand-c-c	1
+level0	6106	EventHelperPlayerRaycast	744	hand-c-c-c-c	1
+level0	6107	EventHelperPlayerRaycast	743	hand-c-c-c-c-c	1
+level0	6108	EventHelperPlayerRaycast	742	hand-c	1
+level0	6111	Ladder	327	LaderMove	1
+level0	6112	AngleChangerSaveHandler	1295	Cube.002-c-c-c-c-c	1
+level0	6113	AngleChangerSaveHandler	1291	Cube.002-c-c-c	1
+level0	6114	AngleChangerSaveHandler	1292	Cube.002-c-c-c-c	1
+level0	6115	AngleChangerSaveHandler	1294	Cube.002-c-c	1
+level0	6116	AngleChangerSaveHandler	1293	Cube.002-c	1
+level0	6117	AngleChangerSaveHandler	539	door-c	1
+level0	6121	ItemListActivateHandler	1457	Brilliants	1
+level0	6125	HelpButtonUI	706	HelpButton (13)	1
+level0	6126	TextMeshProUITranslation	447	Text (TMP)	1
+level0	6130	NeedItemEventSaveHandler	1109	NeedLockerItems	1
+level0	6131	NeedItemEventSaveHandler	1111	NeedLockerItems	1
+level0	6132	NeedItemEventSaveHandler	1110	NeedLockerItems	1
+level0	6133	NeedItemEventSaveHandler	1107	NeedLockerItems	1
+level0	6134	NeedItemEventSaveHandler	1106	NeedLockerItems	1
+level0	6135	NeedItemEventSaveHandler	1108	NeedLockerItems	1
+level0	6136	NeedItemEventSaveHandler	1105	NeedLockerItems	1
+level0	6137	HelpButtonUI	1190	HelpButton (5)	1
+level0	6139	EventHelperPlayerRaycast	1295	Cube.002-c-c-c-c-c	1
+level0	6140	EventHelperPlayerRaycast	1292	Cube.002-c-c-c-c	1
+level0	6141	EventHelperPlayerRaycast	1291	Cube.002-c-c-c	1
+level0	6142	EventHelperPlayerRaycast	1294	Cube.002-c-c	1
+level0	6143	EventHelperPlayerRaycast	1293	Cube.002-c	1
+level0	6146	NeedItemEvent	1515	NeedLockerItems	1
+level0	6149	AngleChangeAnimator	1205	Door	1
+level0	6153	NeedItemEvent	698	TriggerTakeFirefly	1
+level0	6154	PositionAnimationSaveHandler	1601	MetallLader-c	1
+level0	6156	SettingsPanel	1085	SettingsPanel	1
+level0	6158	GameObjectIsActiveSaveLoad	743	hand-c-c-c-c-c	1
+level0	6159	GameObjectIsActiveSaveLoad	742	hand-c	1
+level0	6160	GameObjectIsActiveSaveLoad	745	hand-c-c	1
+level0	6161	GameObjectIsActiveSaveLoad	744	hand-c-c-c-c	1
+level0	6163	GameObjectIsActiveSaveLoad	1025	WoodDoorBlocker	1
+level0	6164	GameObjectEventHandler	1008	BottleOn-c-c	1
+level0	6165	GameObjectEventHandler	1007	BottleOn-c-c-c	1
+level0	6166	GameObjectEventHandler	1006	BottleOn-c-c-c	1
+level0	6167	MovebleItem	769	Bottle	1
+level0	6168	RotatePictures	1189	Pictures (1)	1
+level0	6170	ItemSpawnHelper	565	DropBottle-c-c-c-c-c	1
+level0	6172	HelpButtonUI	1327	HelpButton (16)	1
+level0	6173	TextMeshProUITranslation	1411	Text (TMP)	1
+level0	6175	EventCycleHelper	1395	ReloadDelay-c	1
+level0	6177	GameObjectIsActiveSaveLoad	508	FireflyON-c	1
+level0	6179	NeedItemEvent	1505	NoHand-c-c	1
+level0	6180	NeedItemEvent	1504	NoHand-c-c-c-c	1
+level0	6181	NeedItemEvent	1506	NoHand-c-c-c-c-c	1
+level0	6182	NeedItemEvent	1507	NoHand-c	1
+level0	6184	TextMeshProUITranslation	1454	Text (TMP)	1
+level0	6186	PositionAnimation	1134	secretDoor	1
+level0	6187	DoorObject	1299	WoodDoor	1
+level0	6189	EventWithCheckActiveItems	670	GearBox	1
+level0	6193	TextMeshProUITranslation	1430	Text (TMP)	1
+level0	6194	SetMaterialHandler	503	IndecatorLight	1
+level0	6195	SetMaterialHandler	502	IndecatorLight	1
+level0	6196	SetMaterialHandler	504	IndecatorLight	1
+level0	6198	GameObjectIsActiveSaveLoad	641	NoHand	1
+level0	6199	GameObjectIsActiveSaveLoad	739	Off-c	1
+level0	6200	AngleChangeAnimator	887	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	6202	DoorObject	425	MainDoor	1
+level0	6203	TeleportPanelDificultHandler	497	RespawnQues	1
+level0	6204	TextMeshProUITranslation	909	Text (TMP)	1
+level0	6205	EventHelperPlayerRaycast	1025	WoodDoorBlocker	1
+level0	6207	GameObjectIsActiveSaveLoad	924	Изумруд	1
+level0	6212	ParticleSpawnRegion	1322	SpawnFireParticle	1
+level0	6213	ParticleSpawnRegion	1323	SpawnFireParticle	1
+level0	6214	ParticleSpawnRegion	1321	SpawnFireParticle	1
+level0	6215	ParticleSpawnRegion	1320	SpawnFireParticle	1
+level0	6216	ParticleSpawnRegion	1318	SpawnFireParticle	1
+level0	6217	ParticleSpawnRegion	1319	SpawnFireParticle	1
+level0	6218	ParticleSpawnRegion	1326	SpawnFireParticle	1
+level0	6219	ParticleSpawnRegion	1324	SpawnFireParticle	1
+level0	6220	ParticleSpawnRegion	1325	SpawnFireParticle	1
+level0	6221	NeedItemEvent	1425	NoHand-c-c-c	1
+level0	6222	HelpButtonUI	929	HelpButton	1
+level0	6225	SoundOptionsToggle	1085	SettingsPanel	1
+level0	6226	FastMenuButtonController	647	PauseMenu	1
+level0	6228	EventHelperPlayerRaycast	1049	hand	1
+level0	6231	HelpButtonUI	1003	HelpButton (9)	1
+level0	6234	TextMeshProUITranslation	693	Text (TMP)	1
+level0	6235	MovebleItem	400	MetalLever	1
+level0	6237	ScreemerboxShowHandler	698	TriggerTakeFirefly	1
+level0	6238	GameObjectIsActiveSaveLoad	1177	WoodDoorBlocker-c-c-c-c-c	1
+level0	6239	GameObjectIsActiveSaveLoad	1178	WoodDoorBlocker-c-c-c-c	1
+level0	6240	GameObjectIsActiveSaveLoad	1179	WoodDoorBlocker-c	1
+level0	6241	GameObjectIsActiveSaveLoad	1173	WoodDoorBlocker-c-c-c-c-c-c-c	1
+level0	6242	GameObjectIsActiveSaveLoad	1174	WoodDoorBlocker-c-c	1
+level0	6243	GameObjectIsActiveSaveLoad	1175	WoodDoorBlocker-c-c-c	1
+level0	6244	GameObjectIsActiveSaveLoad	1176	WoodDoorBlocker-c-c-c-c-c-c	1
+level0	6245	ParticleSpawnRegion	374	SpawnFireParticle	1
+level0	6249	EventCycleHelper	1581	Switcher	1
+level0	6251	NeedItemEventSaveHandler	812	Locker	1
+level0	6254	TextMeshProUITranslation	496	Text (TMP)	1
+level0	6255	HelpButtonUI	1086	HelpButton (7)	1
+level0	6256	NeedItemEvent	812	Locker	1
+level0	6257	RewardUIView	1432	Rew	1
+level0	6259	ShrekToiletQuest	733	ТуалетКвест(SHREK)	1
+level0	6260	TextMeshProUITranslation	1347	Text (TMP)	1
+level0	6264	AngleChangerSaveHandler	760	Cube.001-c-c	1
+level0	6265	AngleChangerSaveHandler	761	Cube.001-c-c-c-c	1
+level0	6266	AngleChangerSaveHandler	759	Cube.001-c-c-c-c-c-c-c-c	1
+level0	6267	AngleChangerSaveHandler	758	Cube.001-c-c-c-c-c-c	1
+level0	6268	AngleChangerSaveHandler	756	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	6269	AngleChangerSaveHandler	757	Cube.001-c-c-c-c-c	1
+level0	6270	AngleChangerSaveHandler	755	Cube.001-c-c-c	1
+level0	6271	AngleChangerSaveHandler	766	Cube.001-c-c-c-c-c-c-c	1
+level0	6272	AngleChangerSaveHandler	765	Cube.001-c-c-c-c-c-c-c-c-c-c-c	1
+level0	6273	AngleChangerSaveHandler	764	Cube.001	1
+level0	6274	AngleChangerSaveHandler	762	Cube.001-c-c-c-c-c-c-c-c-c	1
+level0	6275	AngleChangerSaveHandler	763	Cube.001-c	1
+level0	6276	GameObjectIsActiveSaveLoad	1527	Gear2	1
+level0	6278	HelpButtonUI	1349	HelpButton (8)	1
+level0	6279	EventHelperPlayerRaycast	1179	WoodDoorBlocker-c	1
+level0	6280	EventHelperPlayerRaycast	1178	WoodDoorBlocker-c-c-c-c	1
+level0	6281	EventHelperPlayerRaycast	1177	WoodDoorBlocker-c-c-c-c-c	1
+level0	6282	EventHelperPlayerRaycast	1176	WoodDoorBlocker-c-c-c-c-c-c	1
+level0	6283	EventHelperPlayerRaycast	1174	WoodDoorBlocker-c-c	1
+level0	6284	EventHelperPlayerRaycast	1175	WoodDoorBlocker-c-c-c	1
+level0	6285	EventHelperPlayerRaycast	1173	WoodDoorBlocker-c-c-c-c-c-c-c	1
+level0	6287	MovebleItem	1194	Pipe	1
+level0	6289	TextMeshProUITranslation	1428	Text (TMP)	1
+level0	6291	ParticleSpawnRegion	1447	SpawnFireParticle	1
+level0	6294	NeedItemEvent	1362	NeedLockerItems	1
+level0	6295	ShrekSeatQuest	427	ShrekSeatQuest	1
+level0	6296	EventHelperWithNPCTrigger	354	ShrekTrigger	1
+level0	6297	EventHelperWithNPCTrigger	355	ShrekTrigger	1
+level0	6298	EventHelperWithNPCTrigger	353	ShrekTrigger	1
+level0	6299	EventHelperWithNPCTrigger	352	ShrekTrigger	1
+level0	6300	EventHelperWithNPCTrigger	358	ShrekTrigger	1
+level0	6301	EventHelperWithNPCTrigger	357	ShrekTrigger	1
+level0	6302	EventHelperWithNPCTrigger	356	ShrekTrigger	1
+level0	6303	EventHelperWithNPCTrigger	347	ShrekTrigger	1
+level0	6304	EventHelperWithNPCTrigger	349	ShrekTrigger	1
+level0	6305	EventHelperWithNPCTrigger	351	ShrekTrigger	1
+level0	6306	EventHelperWithNPCTrigger	350	ShrekTrigger	1
+level0	6307	EventHelperWithNPCTrigger	348	ShrekTrigger	1
+level0	6310	InteractiveLinker	759	Cube.001-c-c-c-c-c-c-c-c	1
+level0	6311	InteractiveLinker	758	Cube.001-c-c-c-c-c-c	1
+level0	6312	InteractiveLinker	760	Cube.001-c-c	1
+level0	6313	InteractiveLinker	761	Cube.001-c-c-c-c	1
+level0	6314	InteractiveLinker	755	Cube.001-c-c-c	1
+level0	6315	InteractiveLinker	757	Cube.001-c-c-c-c-c	1
+level0	6316	InteractiveLinker	756	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	6317	InteractiveLinker	766	Cube.001-c-c-c-c-c-c-c	1
+level0	6318	InteractiveLinker	764	Cube.001	1
+level0	6319	InteractiveLinker	763	Cube.001-c	1
+level0	6320	InteractiveLinker	762	Cube.001-c-c-c-c-c-c-c-c-c	1
+level0	6321	InteractiveLinker	765	Cube.001-c-c-c-c-c-c-c-c-c-c-c	1
+level0	6322	GameObjectIsActiveSaveLoad	844	hand-c-c-c	1
+level0	6323	InteractiveLinker	808	angle	1
+level0	6326	GameObjectIsActiveSaveLoad	1434	Циркон	1
+level0	6328	GameObjectIsActiveSaveLoad	841	Rubin	1
+level0	6333	EventHelperPlayerRaycast	720	door	1
+level0	6337	MovebleItem	1102	BeeSpray	1
+level0	6339	ItemEnterExitTrigger	636	ItemTrigger	1
+level0	6341	DificultSelectPanel	1064	HardSettings	1
+level0	6345	RotatePictures	1244	Pictures	1
+level0	6346	AngleChangeAnimator	1295	Cube.002-c-c-c-c-c	1
+level0	6347	AngleChangeAnimator	1293	Cube.002-c	1
+level0	6348	AngleChangeAnimator	1294	Cube.002-c-c	1
+level0	6349	AngleChangeAnimator	1291	Cube.002-c-c-c	1
+level0	6350	AngleChangeAnimator	1292	Cube.002-c-c-c-c	1
+level0	6353	DoorObject	1305	WoodDoor2	1
+level0	6354	AngleChangerSaveHandler	978	Handler-c-c-c	1
+level0	6357	MovebleItem	1435	Клей	1
+level0	6360	MovebleItem	1036	KeyGREEN	1
+level0	6361	MovebleItem	1035	KeyBlue	1
+level0	6362	MovebleItem	1039	KeyYELLOW-c	1
+level0	6363	MovebleItem	1038	KeyYELLOW	1
+level0	6364	MovebleItem	1037	KeyRED	1
+level0	6366	NeedItemEventSaveHandler	1362	NeedLockerItems	1
+level0	6368	PositionAnimation	327	LaderMove	1
+level0	6370	AngleChangerSaveHandler	915	Cube.002	1
+level0	6373	Ladder	1172	LaderMove	1
+level0	6376	Flytrap	1631	Flytrap	1
+level0	6377	HelpButtonUI	567	HelpButton (2)	1
+level0	6378	TextMeshProUITranslation	893	Text (TMP)	1
+level0	6379	GameObjectIsActiveSaveLoad	979	Active	1
+level0	6382	RewardUIView	1252	Rew (8)	1
+level0	6383	RewardUIView	1253	Rew (11)	1
+level0	6384	RewardUIView	1247	Rew (4)	1
+level0	6385	RewardUIView	1248	Rew (5)	1
+level0	6386	RewardUIView	1249	Rew (2)	1
+level0	6387	RewardUIView	1250	Rew (15)	1
+level0	6388	RewardUIView	1251	Rew (7)	1
+level0	6389	RewardUIView	1256	Rew (6)	1
+level0	6390	RewardUIView	1257	Rew (9)	1
+level0	6391	RewardUIView	1258	Rew (14)	1
+level0	6392	RewardUIView	1261	Rew (13)	1
+level0	6393	RewardUIView	1259	Rew (3)	1
+level0	6394	RewardUIView	1260	Rew (10)	1
+level0	6395	RewardUIView	1254	Rew (12)	1
+level0	6396	RewardUIView	1255	Rew (1)	1
+level0	6398	RotatePictures	977	Pictures (3)	1
+level0	6399	TextMeshProUITranslation	1600	Text (TMP)	1
+level0	6401	PlayerTriggerEventHelper	698	TriggerTakeFirefly	1
+level0	6402	AngleChangeAnimator	1449	LeverOnPoint	1
+level0	6403	GameObjectIsActiveSaveLoad	772	FireflyON-c	1
+level0	6404	GameObjectIsActiveSaveLoad	771	FireflyON-c	1
+level0	6406	AngleChangeAnimator	433	PipeVentel	1
+level0	6407	EventHelperPlayerRaycast	433	PipeVentel	1
+level0	6408	TextMeshProUITranslation	674	Text (TMP)	1
+level0	6409	HelpButtonUI	856	HelpButton (11)	1
+level0	6411	EventCycleHelper	1093	ReloadDelay-c	1
+level0	6412	EventCycleHelper	1092	ReloadDelay-c-c	1
+level0	6414	TextMeshProUITranslation	438	Text (TMP) (1)	1
+level0	6415	TextMeshProUITranslation	1097	Text (TMP) (1)	1
+level0	6417	TextMeshProUITranslation	1243	Text (TMP)	1
+level0	6418	TextMeshProUITranslation	1148	Text (TMP)	1
+level0	6420	DealoguePushHelper	1443	EatTrigger	1
+level0	6421	EventHelperPlayerRaycast	865	SwitcherHand	1
+level0	6422	EventHelperWithNPCTrigger	1279	ShrekTrigger	1
+level0	6424	TextMeshProUITranslation	966	Text (TMP)	1
+level0	6425	GameObjectIsActiveSaveLoad	1592	SetGear2Trigger	1
+level0	6426	EventCycleHelper	670	GearBox	1
+level0	6429	AngleChangeAnimator	803	SafeDoor	1
+level0	6430	AngleChangeAnimator	869	WoodDoor2-c	1
+level0	6431	AngleChangeAnimator	870	WoodDoor2-c-c	1
+level0	6433	EventHelperPlayerRaycast	649	BottleOn-c	1
+level0	6436	MovebleItem	1339	Magnet	1
+level0	6437	AngleChangeAnimator	1049	hand	1
+level0	6438	AngleChangerSaveHandler	1420	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	6439	AngleChangerSaveHandler	1421	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	6440	AngleChangerSaveHandler	1418	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	6441	AngleChangerSaveHandler	1419	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	6442	AngleChangerSaveHandler	1422	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	6443	AngleChangeAnimator	539	door-c	1
+level0	6444	ItemSpawnHelper	501	SpawnClearBottle	1
+level0	6451	ParticleSpawnRegion	1410	SpawnFireParticle	1
+level0	6453	TextMeshProUITranslation	1163	Text (TMP)	1
+level0	6455	GameObjectIsActiveSaveLoad	649	BottleOn-c	1
+level0	6458	TextMeshProUITranslation	885	Text (TMP) (1)	1
+level0	6460	DoorObject	906	Door	1
+level0	6461	HelpButtonUI	928	HelpButton (17)	1
+level0	6463	InteractiveLinker	803	SafeDoor	1
+level0	6465	EventHelperPlayerRaycast	920	2_low.001	1
+level0	6466	HelpButtonUI	968	HelpButton (14)	1
+level0	6484	InteractiveLinker	1296	door	1
+level0	6489	NeedItemEventSaveHandler	1515	NeedLockerItems	1
+level0	6491	MyQualitySettings	774	QualitySettings	1
+level0	6492	AngleChangerSaveHandler	869	WoodDoor2-c	1
+level0	6493	AngleChangerSaveHandler	870	WoodDoor2-c-c	1
+level0	6494	GasBaker	1621	Baker	1
+level0	6495	NeedItemEvent	1109	NeedLockerItems	1
+level0	6496	NeedItemEvent	1111	NeedLockerItems	1
+level0	6497	NeedItemEvent	1110	NeedLockerItems	1
+level0	6498	NeedItemEvent	1108	NeedLockerItems	1
+level0	6499	NeedItemEvent	1107	NeedLockerItems	1
+level0	6500	NeedItemEvent	1106	NeedLockerItems	1
+level0	6501	NeedItemEvent	1105	NeedLockerItems	1
+level0	6505	EventHelperPlayerRaycast	1140	Buzdolabı_Kapak	1
+level0	6506	AngleChangeAnimator	1140	Buzdolabı_Kapak	1
+level0	6507	AngleChangerSaveHandler	1202	Handler-c-c	1
+level0	6508	AngleChangerSaveHandler	1201	Handler (1)	1
+level0	6509	AngleChangerSaveHandler	1200	Handler-c-c-c-c	1
+level0	6510	AngleChangerSaveHandler	1199	Handler-c	1
+level0	6526	InteractiveLinker	870	WoodDoor2-c-c	1
+level0	6527	InteractiveLinker	869	WoodDoor2-c	1
+level0	6532	NeedItemEvent	1520	BottleTrigger	1
+level0	6533	NeedItemEvent	1521	BottleTrigger	1
+level0	6534	NeedItemEvent	1522	BottleTrigger	1
+level0	6536	EventHelperWithNPCTrigger	654	ShrekTrigger	1
+level0	6539	EventHelperPlayerRaycast	1422	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	6540	EventHelperPlayerRaycast	1420	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	6541	EventHelperPlayerRaycast	1421	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	6542	EventHelperPlayerRaycast	1419	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	6543	EventHelperPlayerRaycast	1418	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level0	6547	AngleChangeAnimator	1629	Cube.001-c-c-c-c-c-c-c-c-c-c	1
+sharedassets1.assets	427	SkinAudioAsset	0	DefaultAudio	1
+sharedassets1.assets	428	ItemCraftAsset	0	CraftLever	1
+sharedassets1.assets	429	ItemCraftAsset	0	FireflyBottleClear 1	1
+sharedassets1.assets	430	ItemCraftAsset	0	FlyBottleClear	1
+sharedassets1.assets	431	ItemCraftAsset	0	LeverPartsGroup	1
+sharedassets1.assets	432	ItemCraftAsset	0	УдочкаВеревка	1
+sharedassets1.assets	433	ItemCraftAsset	0	УдочкаМагнит	1
+sharedassets1.assets	434	ItemDataAsset	0	LeverPart0	1
+sharedassets1.assets	435	ItemDataAsset	0	LeverPart1	1
+sharedassets1.assets	436	ItemDataAsset	0	OrangKey	1
+sharedassets1.assets	437	ItemDataAsset	0	Potato	1
+sharedassets1.assets	438	ItemDataAsset	0	Potion 1	1
+sharedassets1.assets	439	ItemDataAsset	0	Potion 10	1
+sharedassets1.assets	440	ItemDataAsset	0	Potion 11	1
+sharedassets1.assets	441	ItemDataAsset	0	Potion 2	1
+sharedassets1.assets	442	ItemDataAsset	0	Potion 3	1
+sharedassets1.assets	443	ItemDataAsset	0	Potion 4	1
+sharedassets1.assets	444	ItemDataAsset	0	Potion 5	1
+sharedassets1.assets	445	ItemDataAsset	0	Potion 6	1
+sharedassets1.assets	446	ItemDataAsset	0	Potion 7	1
+sharedassets1.assets	447	ItemDataAsset	0	Potion 8	1
+sharedassets1.assets	448	ItemDataAsset	0	Potion 9	1
+sharedassets1.assets	449	ItemDataAsset	0	Potion	1
+sharedassets1.assets	450	ItemDataAsset	0	RockWithBrilliant	1
+sharedassets1.assets	451	ItemDataAsset	0	Веревка	1
+sharedassets1.assets	452	ItemDataAsset	0	УдочкаВеревка	1
+sharedassets1.assets	453	InteractiveObjectSoundAsset	0	Trap	1
+sharedassets1.assets	454	InteractiveObjectSoundAsset	0	Case	1
+sharedassets1.assets	455	InteractiveObjectSoundAsset	0	Casseta	1
+sharedassets1.assets	456	InteractiveObjectSoundAsset	0	Potion	1
+sharedassets1.assets	457	InteractiveObjectSoundAsset	0	PotionCrafter	1
+sharedassets1.assets	460	MovebleItem	293	Potion 5	1
+sharedassets1.assets	461	MovebleItem	297	Удочка С веревкой	1
+sharedassets1.assets	462	MovebleItem	299	Potion 7	1
+sharedassets1.assets	463	MovebleItem	308	Potion 4	1
+sharedassets1.assets	464	MovebleItem	302	Potato	1
+sharedassets1.assets	465	MovebleItem	317	Веревка	1
+sharedassets1.assets	466	ShrekFartObject	306	ShrekFart	1
+sharedassets1.assets	467	DestroyTimer	306	ShrekFart	1
+sharedassets1.assets	468	MovebleItem	307	Potion 10	1
+sharedassets1.assets	469	MovebleItem	298	Potion 1	1
+sharedassets1.assets	470	MovebleItem	312	KeyOrange	1
+sharedassets1.assets	471	MovebleItem	311	Potion	1
+sharedassets1.assets	472	MovebleItem	310	Potion 11	1
+sharedassets1.assets	473	MovebleItem	292	Potion 2	1
+sharedassets1.assets	474	MovebleItem	296	LeverPart1	1
+sharedassets1.assets	475	MovebleItem	303	Potion 3	1
+sharedassets1.assets	476	MovebleItem	314	LeverPart0	1
+sharedassets1.assets	477	MovebleItem	304	Potion 9	1
+sharedassets1.assets	478	MovebleItem	313	Potion 6	1
+sharedassets1.assets	479	MovebleItem	309	RockWithBrilliant	1
+sharedassets1.assets	480	MovebleItem	316	Potion 8	1
+level1	13908	ViewingAdsYG	1891	YandexGame	1
+level1	13946	YandexGame	1891	YandexGame	1
+level1	13991	EventCycleHelper	1	Scene3	1
+level1	13992	UniversalFadeScript	2	black	1
+level1	13994	UniversalFadeScript	3	BlackScreen	1
+level1	13997	NeedItemEvent	4	Trigger	1
+level1	14006	PositionAnimation	13	mesh	1
+level1	14007	PositionAnimationSaveHandler	13	mesh	1
+level1	14013	FixedWorldRotate	1319	Running	1
+level1	14016	ParticleSpawnRegion	21	Kamish	1
+level1	14017	NPCGoToQuest	22	MoveToPoint (4)	1
+level1	14019	UniversalFadeScript	24	NamePanel	1
+level1	14021	QualityEventHandler	25	Livefall (1)	1
+level1	14022	ParticleSpawnRegion	27	Grass (27)	1
+level1	14024	ParticleSpawnRegion	31	Grass (48)	1
+level1	14025	ParticleSpawnRegion	35	Kamish (15)	1
+level1	14026	GameObjectIsActiveSaveLoad	36	HelpActivateTrigger-c-c	1
+level1	14027	PlayerTriggerEventHelper	36	HelpActivateTrigger-c-c	1
+level1	14032	ParticleSpawnRegion	43	Grass (54)	1
+level1	14033	ParticleSpawnRegion	45	Kamish (14)	1
+level1	14036	ParticleSpawnRegion	48	Kamish (11)	1
+level1	14038	EventHelperPlayerRaycast	52	t0	1
+level1	14039	GameObjectIsActiveSaveLoad	56	HelpActivateTrigger-c-c-c-c-c	1
+level1	14040	PlayerTriggerEventHelper	56	HelpActivateTrigger-c-c-c-c-c	1
+level1	14041	GameObjectIsActiveSaveLoad	3387	Плоскость.001	1
+level1	14042	ObjectDropQuest	59	ShrekDropTrapQuest	1
+level1	14047	GameObjectEventHandler	64	LeftRoom	1
+level1	14048	EventCycleHelper	64	LeftRoom	1
+level1	14049	UniversalFadeScript	67	BlackScreen	1
+level1	14052	ParticleSpawnRegion	69	Grass (3)	1
+level1	14053	ScreemerBox	70	ScreemerBoxFion	1
+level1	14055	ScreemerBox	81	ScreemerBoxCar	1
+level1	14056	EventHelperPlayerRaycast	3858	Door.011	1
+level1	14057	AngleChangerSaveHandler	3858	Door.011	1
+level1	14058	AngleChangeAnimator	3858	Door.011	1
+level1	14059	TextMeshProUITranslation	84	Text (TMP)	1
+level1	14060	ParticleSpawnRegion	86	Grass (13)	1
+level1	14062	GameObjectEventHandler	90	Scene1	1
+level1	14063	EventCycleHelper	90	Scene1	1
+level1	14065	EventHelperPlayerRaycast	909	Slider.001	1
+level1	14066	PositionAnimation	909	Slider.001	1
+level1	14067	ParticleSpawnRegion	96	Grass (45)	1
+level1	14068	FixedWorldRotate	1308	Running	1
+level1	14069	NPCGoToQuest	98	MoveToPoint (6)-c-c	1
+level1	14070	ParticleSpawnRegion	99	Grass (69)	1
+level1	14071	ParticleSpawnRegion	100	Grass (18)	1
+level1	14072	ParticleSpawnRegion	103	Grass (43)	1
+level1	14073	ParticleSpawnRegion	105	Grass (23)	1
+level1	14074	NPCGoToQuest	107	MoveToPoint (7)-c-c	1
+level1	14075	SaveSceneController	108	SceneSaveController	1
+level1	14076	FixedWorldRotate	1329	Running	1
+level1	14077	GameObjectIsActiveSaveLoad	112	HelpActivateTrigger-c	1
+level1	14078	PlayerTriggerEventHelper	112	HelpActivateTrigger-c	1
+level1	14079	ParticleSpawnRegion	118	Grass (18)	1
+level1	14080	NPCGoToQuest	119	MoveToPoint (7)-c	1
+level1	14088	ParticleSpawnRegion	130	Grass (65)	1
+level1	14089	ParticleSpawnRegion	131	Grass (35)	1
+level1	14090	ParticleSpawnRegion	132	Grass (62)	1
+level1	14092	ParticleSpawnRegion	134	Grass (17)	1
+level1	14094	LockWithPictures	1471	QuestClockBox	1
+level1	14095	AnimatorChangeStateHandler	1326	Idle	1
+level1	14096	GameObjectEventHandler	1326	Idle	1
+level1	14099	EventHelperWithNPCTrigger	143	WIN TRIGGER	1
+level1	14100	QualityEventHandler	148	Livefall (3)	1
+level1	14101	GameObjectEventHandler	151	LeftRoomScreemer	1
+level1	14102	EventCycleHelper	151	LeftRoomScreemer	1
+level1	14103	ParticalController	154	ParticalController	1
+level1	14109	NPCGoToQuest	164	MoveToPoint (4)-c	1
+level1	14110	ScreemerBox	165	ScreemerBoxPinoc	1
+level1	14113	ParticleSpawnRegion	175	Grass (2)	1
+level1	14114	NPCGoToQuest	177	MoveToPoint (3)-c-c	1
+level1	14115	NPCGoToQuest	179	MoveToPoint (2)	1
+level1	14118	ParticleSpawnRegion	184	Grass (28)	1
+level1	14119	AudioSourceHandler	185	START CAT SCENE MUSIC	1
+level1	14120	GameObjectEventHandler	187	Scene2	1
+level1	14121	EventCycleHelper	189	Scene1	1
+level1	14122	GameObjectEventHandler	189	Scene1	1
+level1	14123	VagonController	191	TrailVagonGroup	1
+level1	14125	CutSceneInteractiveController	197	EndCutScene	1
+level1	14126	ParticleSpawnRegion	198	Grass (56)	1
+level1	14128	DollyTrackHandler	201	Vagon move card	1
+level1	14129	CinemaCardSaveLoad	201	Vagon move card	1
+level1	14132	ItemPlaceSlot	206	ItemSlot 4	1
+level1	14133	NPCGoToQuest	209	MoveToPoint (8)-c	1
+level1	14140	ParticleSpawnRegion	218	Grass (47)	1
+level1	14141	ScreemerBox	219	ScreemerBoxShrek	1
+level1	14142	GameObjectEventHandler	1297	Idle	1
+level1	14143	AnimatorChangeStateHandler	1297	Idle	1
+level1	14147	ParticleSpawnRegion	224	Grass (34)	1
+level1	14148	ParticleSpawnRegion	225	Grass (1)	1
+level1	14150	NPCGoToQuest	233	MoveToPoint (2)-c	1
+level1	14155	PositionAnimation	1762	CellDoorMove	1
+level1	14156	PositionAnimationSaveHandler	1762	CellDoorMove	1
+level1	14157	ParticleSpawnRegion	238	Grass (30)	1
+level1	14159	ParticleSpawnRegion	240	Grass (42)	1
+level1	14160	NPCGoToQuest	242	MoveToPoint (6)-c	1
+level1	14161	NPCGoToQuest	243	MoveToPoint (9)-c	1
+level1	14162	GameObjectIsActiveSaveLoad	1223	Плоскость.003	1
+level1	14166	ParticleSpawnRegion	251	Kamish (12)	1
+level1	14168	EventHelperPlayerRaycast	3274	Door.005	1
+level1	14169	ParticleSpawnRegion	257	Grass (36)	1
+level1	14170	AnimatorChangeStateHandler	1327	crowlow	1
+level1	14171	GameObjectIsActiveSaveLoad	1327	crowlow	1
+level1	14172	EventCycleHelper	1327	crowlow	1
+level1	14177	GameObjectEventHandler	274	Start	1
+level1	14178	EventCycleHelper	274	Start	1
+level1	14179	ParticleSpawnRegion	278	Grass (20)	1
+level1	14180	ParticleSpawnRegion	279	Grass (58)	1
+level1	14184	ParticleSpawnRegion	288	Grass (21)	1
+level1	14185	GameObjectIsActiveSaveLoad	290	HaveRing	1
+level1	14191	NPCGoToQuest	293	MoveToPoint (4)-c-c	1
+level1	14192	EventCycleHelper	294	RoadLine	1
+level1	14194	NPCGoToQuest	300	MoveToPoint (5)	1
+level1	14195	InteractiveLinker	3314	Slider.002	1
+level1	14196	PositionAnimation	3314	Slider.002	1
+level1	14197	NPCGoToQuest	301	MoveToPoint (2)-c-c	1
+level1	14198	GameObjectEventHandler	304	Scene2	1
+level1	14199	ParticleSpawnRegion	305	Grass (1)	1
+level1	14200	ParticleSpawnRegion	307	Grass (53)	1
+level1	14201	ItemPlaceSlot	315	ItemSlot 3	1
+level1	14202	EventHelperPlayerRaycast	316	t1	1
+level1	14207	SceneController	318	SceneController	1
+level1	14209	ParticleSpawnRegion	325	Kamish (18)	1
+level1	14211	NPCGoToQuest	330	MoveToPoint (10)-c	1
+level1	14212	NPCGoToQuest	331	MoveToPoint (5)-c-c	1
+level1	14213	FixedWorldRotate	1291	Running	1
+level1	14214	ParticleSpawnRegion	333	Kamish (16)	1
+level1	14215	GameObjectIsActiveSaveLoad	334	HelpActivateTrigger-c-c-c-c-c-c-c-c	1
+level1	14216	PlayerTriggerEventHelper	334	HelpActivateTrigger-c-c-c-c-c-c-c-c	1
+level1	14217	ParticleSpawnRegion	337	Grass (5)	1
+level1	14218	AngleChangeAnimator	338	Room-c	1
+level1	14219	AngleChangerSaveHandler	338	Room-c	1
+level1	14220	ParticleSpawnRegion	340	Grass (21)	1
+level1	14221	NPCGoToQuest	342	MoveToPoint (1)-c	1
+level1	14222	RotateObjectHandler	3841	MSH_Volga.002	1
+level1	14223	ParticleSpawnRegion	343	Grass (59)	1
+level1	14224	EventHelperPlayerRaycast	4905	DoorDealog	1
+level1	14225	DealoguePushHelper	4905	DoorDealog	1
+level1	14226	EventCycleHelper	4905	DoorDealog	1
+level1	14227	AngleChangeAnimator	345	Lader1	1
+level1	14228	AngleChangerSaveHandler	345	Lader1	1
+level1	14232	QualityEventHandler	350	Livefall	1
+level1	14233	NPCGoToQuest	352	MoveToPoint (8)-c-c	1
+level1	14235	EventCycleHelper	360	Step2	1
+level1	14238	NPCGoToQuest	366	MoveToPoint (3)-c	1
+level1	14243	ParticleSpawnRegion	370	Kamish (10)	1
+level1	14244	ParticleSpawnRegion	371	Grass (31)	1
+level1	14245	EventCycleHelper	373	WoodMoveLadder	1
+level1	14246	ParticleSpawnRegion	375	Kamish (9)	1
+level1	14247	GameObjectIsActiveSaveLoad	378	LockerCaseLink	1
+level1	14248	LockerConnect	378	LockerCaseLink	1
+level1	14249	ParticleSpawnRegion	382	Grass (29)	1
+level1	14250	FixedWorldRotate	1310	Running	1
+level1	14251	NPCGoToQuest	383	MoveToPoint (1)-c-c	1
+level1	14253	ParticleSpawnRegion	390	Grass (19)	1
+level1	14254	TextMeshProUITranslation	392	Text (TMP) (3)	1
+level1	14255	ActivatePlayerTriggerZone	395	MainEnvirZone	1
+level1	14257	ParticleSpawnRegion	399	Grass (63)	1
+level1	14258	ParticleSpawnRegion	401	Grass (37)	1
+level1	14259	UniversalFadeScript	402	black	1
+level1	14265	GameObjectEventHandler	1299	Puppy_1_0	1
+level1	14266	AnimatorChangeStateHandler	1299	Puppy_1_0	1
+level1	14267	DestroyWithQuality	410	FOG	1
+level1	14268	ParticleSpawnRegion	414	Grass (40)	1
+level1	14269	AnimatorChangeStateHandler	1304	IdleFion	1
+level1	14271	EventCycleHelper	417	Scene1	1
+level1	14272	DealoguePushHelper	420	StartCutScene	1
+level1	14273	ParticleSpawnRegion	422	Grass (20)	1
+level1	14274	NPCGoToQuest	425	MoveToPoint (1)	1
+level1	14279	ParticleSpawnRegion	436	Grass (24)	1
+level1	14280	ParticleSpawnRegion	437	Grass (46)	1
+level1	14285	EventCycleHelper	441	RoadLine (1)	1
+level1	14286	HelpProgressController	443	HELP PROGRESS	1
+level1	14288	ParticleSpawnRegion	445	Grass (11)	1
+level1	14289	EventCycleHelper	455	MoveToGarage	1
+level1	14293	PlayerPathRecorder	461	PlayerQuestPath	1
+level1	14294	ParticleSpawnRegion	462	Kamish (13)	1
+level1	14296	ParticleSpawnRegion	465	Grass (10)	1
+level1	14297	AngleChangeAnimator	467	Room	1
+level1	14298	AngleChangerSaveHandler	467	Room	1
+level1	14300	ParticleSpawnRegion	470	Grass (17)	1
+level1	14301	GameObjectEventHandler	478	Uping	1
+level1	14302	EventCycleHelper	478	Uping	1
+level1	14309	EventCycleHelper	485	Active	1
+level1	14310	PlayGlobalSoundHandler	485	Active	1
+level1	14311	NPCGoToQuest	488	MoveToPoint (3)	1
+level1	14312	AngleChangeAnimator	489	Door	1
+level1	14317	ScreemerBox	500	ScreemerBoxFlytrap	1
+level1	14318	ScreemerBox	503	ScreemerBoxBee	1
+level1	14319	GameObjectIsActiveSaveLoad	505	ScreemerDonkey	1
+level1	14320	ParticleSpawnRegion	506	Grass (14)	1
+level1	14321	ParticleSpawnRegion	508	Grass (23)	1
+level1	14322	ParticleSpawnRegion	509	Grass (57)	1
+level1	14323	ParticleSpawnRegion	510	Grass (22)	1
+level1	14324	EventCycleHelper	3867	Handler-c	1
+level1	14325	GameObjectIsActiveSaveLoad	512	NeedGiveKeyEvent	1
+level1	14326	EventCycleHelper	512	NeedGiveKeyEvent	1
+level1	14327	ParticleSpawnRegion	514	Grass (60)	1
+level1	14328	ParticleSpawnRegion	515	Grass (6)	1
+level1	14330	SetMaterialHandler	1334	CarLowPoly	1
+level1	14331	GameObjectEventHandler	1334	CarLowPoly	1
+level1	14332	PositionAnimation	1334	CarLowPoly	1
+level1	14333	PlayerTriggerEventHelper	1334	CarLowPoly	1
+level1	14334	ScreemerboxShowHandler	1334	CarLowPoly	1
+level1	14336	TextMeshProUITranslation	526	tt	1
+level1	14337	ParticleSpawnRegion	527	Grass (67)	1
+level1	14338	GameObjectEventHandler	530	Scene1	1
+level1	14339	EventCycleHelper	530	Scene1	1
+level1	14340	ActivatePlayerTriggerZone	532	UndegroundTrigger	1
+level1	14342	AngleChangerSaveHandler	1456	Door	1
+level1	14343	EventHelperPlayerRaycast	1456	Door	1
+level1	14344	AngleChangeAnimator	1456	Door	1
+level1	14345	GameObjectIsActiveSaveLoad	534	HelpActivateTrigger-c-c-c-c	1
+level1	14346	PlayerTriggerEventHelper	534	HelpActivateTrigger-c-c-c-c	1
+level1	14347	ParticleSpawnRegion	535	Grass (55)	1
+level1	14348	ParticleSpawnRegion	536	Kamish (3)	1
+level1	14350	ItemOnNPCFixer	538	ItemFixer	1
+level1	14351	ParticleSpawnRegion	539	Grass (44)	1
+level1	14352	ParticleSpawnRegion	540	Grass (26)	1
+level1	14353	ParticleSpawnRegion	543	Grass (2)	1
+level1	14355	ParticleSpawnRegion	546	Grass (33)	1
+level1	14356	ParticleSpawnRegion	547	Kamish (2)	1
+level1	14360	EventCycleHelper	1333	Idle	1
+level1	14361	AnimatorChangeStateHandler	1333	Idle	1
+level1	14362	PositionAnimation	1333	Idle	1
+level1	14363	ParticleSpawnRegion	549	Grass (22)	1
+level1	14364	GameObjectEventHandler	550	Scene1	1
+level1	14365	EventCycleHelper	550	Scene1	1
+level1	14366	ParticleSpawnRegion	551	Grass (49)	1
+level1	14371	TextMeshProUITranslation	553	Text (TMP) (1)	1
+level1	14373	DollyTrackHandler	555	Dolly Cart	1
+level1	14375	ItemPlaceSlot	558	ItemSlot 2	1
+level1	14377	ParticleSpawnRegion	564	Grass (71)	1
+level1	14378	QualityEventHandler	566	Livefall (4)	1
+level1	14379	ParticleSpawnRegion	567	Kamish (1)	1
+level1	14380	ParticleSpawnRegion	568	Grass (38)	1
+level1	14384	GameObjectEventHandler	572	Scene2	1
+level1	14385	GameObjectIsActiveSaveLoad	573	HelpActivateTrigger	1
+level1	14386	PlayerTriggerEventHelper	573	HelpActivateTrigger	1
+level1	14388	GameObjectEventHandler	576	OutOnRoof	1
+level1	14389	EventCycleHelper	576	OutOnRoof	1
+level1	14390	ParticleSpawnRegion	577	Kamish (19)	1
+level1	14391	GameObjectIsActiveSaveLoad	578	HelpActivateTrigger-c-c-c	1
+level1	14392	PlayerTriggerEventHelper	578	HelpActivateTrigger-c-c-c	1
+level1	14393	ParticleSpawnRegion	579	Kamish (8)	1
+level1	14394	EventCycleHelper	580	EndStep	1
+level1	14395	TextMeshProUITranslation	582	Что делать?	1
+level1	14396	ParticleSpawnRegion	584	Grass	1
+level1	14398	ItemSpawnHelper	588	DropKeySpawner	1
+level1	14399	ParticleSpawnRegion	589	Kamish (6)	1
+level1	14405	EventHelperPlayerRaycast	599	Door	1
+level1	14406	AngleChangeAnimator	599	Door	1
+level1	14407	EventHelperPlayerRaycast	3386	Door.009	1
+level1	14408	GameObjectIsActiveSaveLoad	3012	Плоскость.002	1
+level1	14409	ParticleSpawnRegion	605	Grass (64)	1
+level1	14410	GameObjectEventHandler	611	RightRoomScreemer	1
+level1	14411	EventCycleHelper	611	RightRoomScreemer	1
+level1	14412	EventCycleHelper	613	Scene1	1
+level1	14413	GameResultController	614	GAME RESULT	1
+level1	14417	RotateObjectHandler	3510	MSH_Volga.001	1
+level1	14418	ParticleSpawnRegion	620	Grass (68)	1
+level1	14419	ParticleSpawnRegion	622	Grass (50)	1
+level1	14420	ParticleSpawnRegion	623	Grass (41)	1
+level1	14422	ParticleSpawnRegion	632	Grass	1
+level1	14423	PlayGlobalSoundHandler	2076	TriggerTakeFirefly	1
+level1	14424	ParticleSpawnRegion	633	Grass (12)	1
+level1	14425	ParticleSpawnRegion	644	Grass (51)	1
+level1	14426	EventCycleHelper	645	Step3	1
+level1	14427	UniversalFadeScript	646	BlackScreen	1
+level1	14430	GameObjectEventHandler	647	Scene1	1
+level1	14431	EventCycleHelper	647	Scene1	1
+level1	14432	GameObjectIsActiveSaveLoad	648	HelpActivateTrigger-c-c-c-c-c-c-c-c-c	1
+level1	14433	PlayerTriggerEventHelper	648	HelpActivateTrigger-c-c-c-c-c-c-c-c-c	1
+level1	14434	NPCGoToQuest	653	MoveToPoint-c	1
+level1	14435	ParticleSpawnRegion	656	Grass (8)	1
+level1	14436	ActionBackgroundMusic	657	BackgroundMusic	1
+level1	14437	GameObjectIsActiveSaveLoad	660	HelpActivateTrigger-c-c-c-c-c-c-c	1
+level1	14438	PlayerTriggerEventHelper	660	HelpActivateTrigger-c-c-c-c-c-c-c	1
+level1	14439	GameObjectIsActiveSaveLoad	661	HelpActivateTrigger-c-c-c-c-c-c-c-c-c-c	1
+level1	14440	PlayerTriggerEventHelper	661	HelpActivateTrigger-c-c-c-c-c-c-c-c-c-c	1
+level1	14441	TextMeshProUITranslation	662	Text (TMP)	1
+level1	14442	GameObjectEventHandler	663	DropAndOut	1
+level1	14443	EventCycleHelper	663	DropAndOut	1
+level1	14444	ParticleSpawnRegion	668	Grass (7)	1
+level1	14445	GameObjectEventHandler	670	Scene2	1
+level1	14446	EventCycleHelper	670	Scene2	1
+level1	14447	PositionAnimation	1293	CarLowPoly	1
+level1	14448	GameObjectEventHandler	1293	CarLowPoly	1
+level1	14449	SetMaterialHandler	1293	CarLowPoly	1
+level1	14450	PlayerTriggerEventHelper	1293	CarLowPoly	1
+level1	14451	ScreemerboxShowHandler	1293	CarLowPoly	1
+level1	14452	ParticleSpawnRegion	677	Grass (61)	1
+level1	14457	PlayGlobalSoundHandler	2636	Collider	1
+level1	14462	ParticleSpawnRegion	689	Grass (24)	1
+level1	14463	ParticleSpawnRegion	691	Grass (16)	1
+level1	14466	ItemObjectPool	694	ItemPoolingController	1
+level1	14467	GameObjectEventHandler	1292	Running	1
+level1	14468	AnimatorChangeStateHandler	1292	Running	1
+level1	14469	GameObjectEventHandler	697	RightRoom	1
+level1	14470	EventCycleHelper	697	RightRoom	1
+level1	14475	ParticleSpawnRegion	699	Grass (4)	1
+level1	14476	ItemCrafter	700	CraftOfPotion	1
+level1	14477	PlayGlobalSoundHandler	4050	Collider	1
+level1	14478	UniversalFadeScript	701	BlackScreen	1
+level1	14481	GameObjectIsActiveSaveLoad	702	HelpActivateTrigger-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	14482	PlayerTriggerEventHelper	702	HelpActivateTrigger-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	14483	UniversalFadeScript	703	BlackScreen	1
+level1	14486	EventCycleHelper	704	Step1	1
+level1	14488	NeedItemEvent	712	NeedRingEvent	1
+level1	14489	NeedItemEventSaveHandler	712	NeedRingEvent	1
+level1	14490	GameObjectIsActiveSaveLoad	715	HelpActivateTrigger-c-c-c-c-c-c	1
+level1	14491	PlayerTriggerEventHelper	715	HelpActivateTrigger-c-c-c-c-c-c	1
+level1	14492	PlayerMovePlatformTrigger	716	PlayerTrigger	1
+level1	14497	TextMeshProUITranslation	721	Text (TMP)	1
+level1	14498	ParticleSpawnRegion	723	Kamish (7)	1
+level1	14499	NPCGoToQuest	728	MoveToPoint-c-c	1
+level1	14501	DificultSceneController	731	DeificultController	1
+level1	14506	InteractiveLinker	2607	Куб	1
+level1	14508	ParticleSpawnRegion	737	Grass (15)	1
+level1	14511	ItemSpawnHelper	741	KeySpawner	1
+level1	14512	EventHelperPlayerRaycast	1423	Door.007	1
+level1	14513	AngleChangerSaveHandler	1423	Door.007	1
+level1	14514	AngleChangeAnimator	1423	Door.007	1
+level1	14516	ParticleSpawnRegion	746	Kamish (5)	1
+level1	14519	ParticleSpawnRegion	754	Grass (3)	1
+level1	14521	ParticleSpawnRegion	757	Kamish (17)	1
+level1	14522	NPCGoToQuest	758	MoveToPoint	1
+level1	14523	ParticleSpawnRegion	759	Grass (52)	1
+level1	14524	NPCGoToQuest	760	MoveToPoint (5)-c	1
+level1	14525	ParticleSpawnRegion	761	Grass (25)	1
+level1	14526	TextMeshProUITranslation	763	Что делать?	1
+level1	14532	ParticleSpawnRegion	767	Grass (9)	1
+level1	14533	GameObjectEventHandler	771	Scene2	1
+level1	14535	AngleChangeAnimator	774	Lader2	1
+level1	14536	AngleChangerSaveHandler	774	Lader2	1
+level1	14539	UniversalFadeScript	779	BlackScreen	1
+level1	14544	ParticleSpawnRegion	788	Grass (70)	1
+level1	14545	ParticleSpawnRegion	794	Grass (32)	1
+level1	14546	ItemPlaceSlot	795	ItemSlot 1	1
+level1	14547	ParticleSpawnRegion	796	Grass (19)	1
+level1	14548	QualityEventHandler	798	Livefall (2)	1
+level1	14549	EventCycleHelper	799	Scene2	1
+level1	14550	GameObjectEventHandler	799	Scene2	1
+level1	14551	ParticleSpawnRegion	800	Kamish (4)	1
+level1	14553	PositionAnimation	1275	Idle2	1
+level1	14554	AnimatorChangeStateHandler	1275	Idle2	1
+level1	14555	NeedItemEvent	805	NeedVentelTrigger	1
+level1	14556	GameObjectIsActiveSaveLoad	805	NeedVentelTrigger	1
+level1	14557	ParticleSpawnRegion	806	Grass (66)	1
+level1	14558	GameObjectIsActiveSaveLoad	808	HelpActivateTrigger-c-c-c-c-c-c-c-c-c-c-c	1
+level1	14559	PlayerTriggerEventHelper	808	HelpActivateTrigger-c-c-c-c-c-c-c-c-c-c-c	1
+level1	14560	GameObjectEventHandler	810	Scene1	1
+level1	14561	EventCycleHelper	810	Scene1	1
+level1	14562	ParticleSpawnRegion	812	Grass (39)	1
+level1	14563	LockerObject	1832	DoorLocker (2)	1
+level1	14565	DoorObject	981	WoodDoor2 (1)	1
+level1	14566	DoorObject	982	WoodDoor2 (2)	1
+level1	14569	GameObjectIsActiveSaveLoad	1797	Brilliant (5)-c	1
+level1	14573	PlayTimeObject	2888	PlayerFolder	1
+level1	14578	MoveItemViewUI	2764	ItemView (3)	1
+level1	14579	AngleChangeAnimator	1826	Gear1	1
+level1	14580	MoveItemViewUI	2879	ItemView	1
+level1	14581	RotateFixed	4805	mixamorig:Spine2	1
+level1	14583	MovebleItem	1144	Potion 5	1
+level1	14584	MovebleItem	1145	Potion 5-c	1
+level1	14586	EventCycleHelper	2294	ReloadDelay-c-c-c-c-c	1
+level1	14588	TextMeshProUITranslation	4126	Text (TMP)	1
+level1	14590	AngleChangeAnimator	4933	Gear2-c	1
+level1	14591	NPCAnimationController	1827	Run	1
+level1	14592	AndroidBlackScreenFix	3369	GameController	1
+level1	14595	NPCViewTrigger	3702	Cube (2)	1
+level1	14597	MovebleItem	1816	Удочка С веревкой	1
+level1	14600	AngleChangeAnimator	2650	hand-c-c-c	1
+level1	14602	EventCycleHelper	3042	ReloadDelay-c-c-c-c	1
+level1	14603	GameObjectIsActiveSaveLoad	2592	Active	1
+level1	14604	TextMeshProUITranslation	2605	Text (TMP)	1
+level1	14605	TextMeshProUITranslation	1432	Text (TMP)	1
+level1	14610	AngleChangeAnimator	2131	door	1
+level1	14611	EventHelperPlayerRaycast	3875	Door	1
+level1	14614	TextMeshProUITranslation	3996	Text (TMP)	1
+level1	14619	AnimationController	3994	Running	1
+level1	14621	ItemSpawnHelper	3509	DropBottle-c-c-c-c	1
+level1	14622	GameObjectIsActiveSaveLoad	4288	FireflyON-c-c-c-c	1
+level1	14624	NPCViewTrigger	3222	Sphere	1
+level1	14626	OffAdsForRewardController	2727	OFF_ADS_FOR_REWARD	1
+level1	14627	CanvasObectMarkUIView	3700	CanvasMARKS	1
+level1	14634	InteractiveLinker	5242	Cube.001-c-c-c-c-c-c-c-c-c-c	1
+level1	14636	MovebleItem	2034	Potion 7	1
+level1	14637	MovebleItem	2033	Potion 7-c	1
+level1	14639	EventHelperWithNPCTrigger	3711	ShrekTrigger	1
+level1	14641	NPCViewTrigger	5187	Cube (4)	1
+level1	14643	GameObjectIsActiveSaveLoad	4636	Сапфир	1
+level1	14646	MovebleItem	3333	Potion 4	1
+level1	14647	MovebleItem	3334	Potion 4-c	1
+level1	14650	NPCQuestController	3986	DogNPC	1
+level1	14651	ScaleFixed	4486	mixamorig:RightArm	1
+level1	14655	ItemOnNPCFixer	1953	ItemFixer	1
+level1	14657	NPCViewTrigger	2959	Sphere	1
+level1	14659	PlayerTriggerEventHelper	3729	Trigger	1
+level1	14660	PlayerTriggerEventHelper	3730	Trigger	1
+level1	14661	PlayerTriggerEventHelper	3731	Trigger	1
+level1	14662	PlayerTriggerEventHelper	3732	Trigger	1
+level1	14663	NPCRotSound	3944	Audio Source	1
+level1	14664	AngleChangerSaveHandler	5242	Cube.001-c-c-c-c-c-c-c-c-c-c	1
+level1	14665	AngleChangerSaveHandler	4073	door	1
+level1	14667	NeedItemEvent	4767	TriggerTakeFirefly	1
+level1	14668	NeedItemEvent	4766	TriggerTakeFirefly	1
+level1	14669	TextMeshProUITranslation	1185	Text (TMP)	1
+level1	14671	GameObjectIsActiveSaveLoad	4875	Off-c-c-c-c	1
+level1	14672	GameObjectIsActiveSaveLoad	4874	Off-c-c-c	1
+level1	14673	GameObjectIsActiveSaveLoad	4878	Off-c-c-c-c-c-c	1
+level1	14674	GameObjectIsActiveSaveLoad	4877	Off-c-c-c-c-c	1
+level1	14675	GameObjectIsActiveSaveLoad	4876	Off-c-c	1
+level1	14676	NPCViewTrigger	4030	Cube (1)	1
+level1	14678	ParticleSpawnRegion	1386	SpawnFireParticle	1
+level1	14679	ParticleSpawnRegion	1387	SpawnFireParticle	1
+level1	14680	ParticleSpawnRegion	1389	SpawnFireParticle	1
+level1	14681	ParticleSpawnRegion	1388	SpawnFireParticle	1
+level1	14682	ParticleSpawnRegion	1390	SpawnFireParticle	1
+level1	14683	ParticleSpawnRegion	1394	SpawnFireParticle	1
+level1	14684	ParticleSpawnRegion	1391	SpawnFireParticle	1
+level1	14685	ParticleSpawnRegion	1392	SpawnFireParticle	1
+level1	14686	ParticleSpawnRegion	1393	SpawnFireParticle	1
+level1	14687	ParticleSpawnRegion	1396	SpawnFireParticle	1
+level1	14688	ParticleSpawnRegion	1397	SpawnFireParticle	1
+level1	14689	ParticleSpawnRegion	1395	SpawnFireParticle	1
+level1	14690	ParticleSpawnRegion	1398	SpawnFireParticle	1
+level1	14693	MovebleItem	2090	Циркон-c	1
+level1	14694	MovebleItem	2091	Циркон-c-c	1
+level1	14695	MovebleItem	2092	Циркон-c-c-c	1
+level1	14696	AngleChangerSaveHandler	2593	angle	1
+level1	14699	NPCViewTrigger	2094	Cube (3)	1
+level1	14700	GameObjectIsActiveSaveLoad	2089	LeverOff	1
+level1	14702	PositionAnimationSaveHandler	2352	MetallLader	1
+level1	14703	TextMeshProUITranslation	3984	Text (TMP)	1
+level1	14707	SetMaterialHandler	3699	IndecatorLight	1
+level1	14708	MovebleItem	2766	Potato	1
+level1	14709	MovebleItem	2767	Potato-c-c	1
+level1	14710	MovebleItem	2765	Potato-c	1
+level1	14711	NPCViewTrigger	1628	Trigger	1
+level1	14712	AngleChangerSaveHandler	2818	Handler	1
+level1	14713	AngleChangeAnimator	3618	WoodDoor2	1
+level1	14715	AngleChangeAnimator	3799	Door1	1
+level1	14716	AngleChangeAnimator	3798	Door1	1
+level1	14717	AngleChangeAnimator	3797	Door1	1
+level1	14718	AngleChangeAnimator	3796	Door1	1
+level1	14719	MovebleItem	4257	Gear2	1
+level1	14720	MovebleItem	2630	Удочка	1
+level1	14722	MovebleItem	5178	Веревка	1
+level1	14725	NeedItemEvent	2830	Cube	1
+level1	14727	Ladder	4819	sm_ladder	1
+level1	14728	GameObjectIsActiveSaveLoad	4437	ReloadDelay-c	1
+level1	14731	TelegramLinkHelp	4162	Telegram	1
+level1	14732	GameObjectIsActiveSaveLoad	1615	stick-c	1
+level1	14733	GameObjectIsActiveSaveLoad	1612	stick-c-c-c-c	1
+level1	14734	GameObjectIsActiveSaveLoad	1614	stick-c-c-c	1
+level1	14735	GameObjectIsActiveSaveLoad	1613	stick-c-c-c-c-c	1
+level1	14736	GameObjectIsActiveSaveLoad	1617	stick-c-c-c-c-c-c-c	1
+level1	14737	GameObjectIsActiveSaveLoad	1616	stick	1
+level1	14738	GameObjectIsActiveSaveLoad	1618	stick-c-c-c-c-c-c	1
+level1	14739	PlayerTriggerEventHelper	4658	EatTrigger	1
+level1	14741	AngleChangeAnimator	4548	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	14742	AngleChangeAnimator	4545	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	14743	AngleChangeAnimator	4544	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	14744	AngleChangeAnimator	4547	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	14745	AngleChangeAnimator	4546	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	14747	EventHelperWithNPCTrigger	4936	ShrekTrigger	1
+level1	14748	EventHelperWithNPCTrigger	4937	ShrekTrigger	1
+level1	14750	EventCycleHelper	2519	BlackScreen	1
+level1	14752	TextMeshProUITranslation	1067	TX	1
+level1	14753	HelpButtonUI	4693	HelpButton (12)	1
+level1	14755	GameObjectEventHandler	1831	BottleOn-c	1
+level1	14756	NPCController	2569	Fion	1
+level1	14757	ADShowTimer	1925	ADSShow	1
+level1	14758	DoorObject	2602	Door	1
+level1	14759	ItemSpawnHelper	3483	DropBottle-c-c-c-c-c-c-c	1
+level1	14760	ItemSpawnHelper	3485	DropBottle-c-c-c-c-c-c-c-c-c-c	1
+level1	14761	ItemSpawnHelper	3484	DropBottle-c-c-c-c-c-c-c-c-c	1
+level1	14762	ItemSpawnHelper	3481	DropBottle-c-c-c-c-c-c-c-c	1
+level1	14763	ItemSpawnHelper	3482	DropBottle-c-c-c-c-c	1
+level1	14765	InteractiveLinker	3618	WoodDoor2	1
+level1	14767	NPCController	3749	Pinocio	1
+level1	14769	TextMeshProUITranslation	5188	Text (TMP)	1
+level1	14770	DoorObject	2783	WoodDoor (1)	1
+level1	14771	DoorObject	2782	WoodDoor (1)	1
+level1	14772	DoorObject	2781	WoodDoor (4)	1
+level1	14773	DoorObject	2780	WoodDoor (4)	1
+level1	14774	DoorObject	2778	WoodDoor (4)	1
+level1	14775	DoorObject	2779	WoodDoor	1
+level1	14776	DoorObject	2777	WoodDoor (1)	1
+level1	14777	DoorObject	2776	WoodDoor (4)	1
+level1	14778	DoorObject	2775	WoodDoor	1
+level1	14779	DoorObject	2774	WoodDoor (2)	1
+level1	14780	DoorObject	2772	WoodDoor (3)	1
+level1	14781	DoorObject	2773	WoodDoor (4)	1
+level1	14782	GameObjectIsActiveSaveLoad	3027	Brilliant (1)-c	1
+level1	14783	NPCAudioController	3944	Audio Source	1
+level1	14785	AngleChangeAnimator	1771	Door2	1
+level1	14788	LangSwitchPanel	2338	LangPanel	1
+level1	14789	EventHelperPlayerRaycast	2951	Cube.002	1
+level1	14790	HelpButtonUI	4661	HelpButton (3)	1
+level1	14791	EventTriggerWithMoveItem	3729	Trigger	1
+level1	14792	EventTriggerWithMoveItem	3730	Trigger	1
+level1	14793	EventTriggerWithMoveItem	3731	Trigger	1
+level1	14794	EventTriggerWithMoveItem	3732	Trigger	1
+level1	14796	AngleChangeAnimator	2239	hand-c-c-c-c-c	1
+level1	14797	AngleChangeAnimator	2240	hand-c-c-c-c-c-c	1
+level1	14798	AngleChangeAnimator	2238	hand-c	1
+level1	14799	AngleChangeAnimator	2242	hand-c-c	1
+level1	14800	AngleChangeAnimator	2243	hand-c-c-c-c-c-c-c	1
+level1	14801	AngleChangeAnimator	2241	hand-c-c-c-c	1
+level1	14802	MovebleItem	4862	UpDoorKey-c	1
+level1	14803	MovebleItem	4863	UpDoorKey (2)	1
+level1	14804	MovebleItem	4864	UpDoorKey-c-c	1
+level1	14805	MovebleItem	4866	UpDoorKey	1
+level1	14807	GameObjectIsActiveSaveLoad	2294	ReloadDelay-c-c-c-c-c	1
+level1	14808	ItemSpawnHelper	4022	DropBottle-c-c-c	1
+level1	14809	ItemSpawnHelper	4023	DropBottle-c-c	1
+level1	14812	HelpUIPanelController	2885	HELP Panel	1
+level1	14814	HelpButtonUI	5193	HelpButton (1)	1
+level1	14816	LockerObject	927	DoorLocker	1
+level1	14817	AngleChangerSaveHandler	3618	WoodDoor2	1
+level1	14818	NPCTriggeredWithPlayerHandler	3522	TakeTrigger	1
+level1	14821	LinkPositionAndRotation	1435	HandPoints	1
+level1	14831	GameObjectIsActiveSaveLoad	4858	NoHand-c-c-c-c-c-c	1
+level1	14832	GameObjectIsActiveSaveLoad	4859	NoHand-c-c-c-c-c	1
+level1	14833	GameObjectIsActiveSaveLoad	4860	NoHand-c	1
+level1	14834	GameObjectIsActiveSaveLoad	4856	NoHand-c-c	1
+level1	14835	GameObjectIsActiveSaveLoad	4857	NoHand-c-c-c-c-c-c-c	1
+level1	14836	GameObjectIsActiveSaveLoad	4855	NoHand-c-c-c-c	1
+level1	14837	NeedItemEvent	4050	Collider	1
+level1	14839	MovebleItem	4725	KeyOrange	1
+level1	14843	GameController	3369	GameController	1
+level1	14844	NPCQuestController	4042	Shrek	1
+level1	14845	SceneLoadHelper	1527	Переход между сценами	1
+level1	14847	NeedItemEvent	2263	BottleTrigger	1
+level1	14851	RotateFixed	3066	mixamorig:Spine	1
+level1	14854	EventHelperPlayerRaycast	2650	hand-c-c-c	1
+level1	14856	AngleChangeAnimator	4073	door	1
+level1	14857	TextMeshProUITranslation	2087	Text (TMP)	1
+level1	14858	TextMeshProUITranslation	2649	Text (TMP)	1
+level1	14859	GameObjectIsActiveSaveLoad	3929	Brilliant (3)-c	1
+level1	14862	NPCAnimationController	1187	Puppy_1_0	1
+level1	14863	RotatePictures	957	Pictures (2)	1
+level1	14864	TextMeshProUITranslation	4701	Text (TMP)	1
+level1	14865	MovebleItem	3212	BottleWithFirefly	1
+level1	14866	MovebleItem	3210	BottleWithFirefly-c	1
+level1	14867	MovebleItem	3211	BottleWithFirefly-c-c	1
+level1	14868	MovebleItem	3217	BottleWithFirefly-c-c-c-c-c-c-c-c	1
+level1	14869	MovebleItem	3218	BottleWithFirefly-c-c-c-c-c	1
+level1	14870	MovebleItem	3219	BottleWithFirefly-c-c-c-c-c-c	1
+level1	14871	MovebleItem	3216	BottleWithFirefly-c-c-c-c-c-c-c-c-c	1
+level1	14872	MovebleItem	3215	BottleWithFirefly-c-c-c-c	1
+level1	14873	MovebleItem	3213	BottleWithFirefly-c-c-c	1
+level1	14874	MovebleItem	3214	BottleWithFirefly-c-c-c-c-c-c-c	1
+level1	14875	MovebleItem	4105	Izumrud-c	1
+level1	14876	MovebleItem	4104	Izumrud	1
+level1	14877	MovebleItem	4106	Izumrud-c-c	1
+level1	14878	NeedItemEvent	1802	NoHand	1
+level1	14881	NeedItemEvent	5090	SetGear2Trigger	1
+level1	14882	EventHelperPlayerRaycast	2789	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	14884	AngleChangeAnimator	2593	angle	1
+level1	14890	TextMeshProUITranslation	962	Text (TMP)	1
+level1	14895	UniversalFadeScript	2234	black	1
+level1	14896	GameObjectIsActiveSaveLoad	3373	hand	1
+level1	14900	MoveItemViewUI	1909	ItemView (2)	1
+level1	14903	NeedItemEvent	3822	TriggerTakeFirefly	1
+level1	14904	MovebleItem	3315	Potion 10	1
+level1	14905	MovebleItem	3316	Potion 10-c	1
+level1	14906	AngleChangerSaveHandler	2789	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	14907	NPCViewTrigger	3009	Cube (4)	1
+level1	14908	AngleChangeAnimator	2350	Cube.001-c-c-c-c-c-c-c	1
+level1	14909	AngleChangeAnimator	2349	Cube.001-c-c-c-c-c-c-c-c-c-c-c	1
+level1	14910	AngleChangeAnimator	2346	Cube.001-c-c-c-c-c-c-c-c-c	1
+level1	14911	AngleChangeAnimator	2347	Cube.001-c	1
+level1	14912	AngleChangeAnimator	2348	Cube.001	1
+level1	14913	AngleChangeAnimator	2344	Cube.001-c-c	1
+level1	14914	AngleChangeAnimator	2345	Cube.001-c-c-c-c	1
+level1	14915	AngleChangeAnimator	2342	Cube.001-c-c-c-c-c-c	1
+level1	14916	AngleChangeAnimator	2343	Cube.001-c-c-c-c-c-c-c-c	1
+level1	14917	AngleChangeAnimator	2340	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	14918	AngleChangeAnimator	2341	Cube.001-c-c-c-c-c	1
+level1	14919	AngleChangeAnimator	2339	Cube.001-c-c-c	1
+level1	14921	GameObjectIsActiveSaveLoad	3232	BottleOn-c-c-c-c-c-c	1
+level1	14922	GameObjectIsActiveSaveLoad	3233	BottleOn-c-c-c-c-c	1
+level1	14923	GameObjectIsActiveSaveLoad	3231	BottleOn-c-c	1
+level1	14924	GameObjectIsActiveSaveLoad	3230	BottleOn-c-c-c-c	1
+level1	14925	GameObjectIsActiveSaveLoad	3229	BottleOn-c-c-c	1
+level1	14934	Ladder	3569	sm_ladder	1
+level1	14935	Ladder	3571	sm_ladder	1
+level1	14936	Ladder	3570	sm_ladder	1
+level1	14937	Ladder	3568	sm_ladder	1
+level1	14938	MovebleItem	1897	Potion 1	1
+level1	14939	MovebleItem	1898	Potion 1-c	1
+level1	14943	NPCTrigger	4327	head	1
+level1	14944	TextMeshProUITranslation	2183	Text (TMP)	1
+level1	14945	NPCViewTrigger	1168	Cube	1
+level1	14947	HelpButtonUI	4224	HelpButton (10)	1
+level1	14948	NeedItemEvent	4896	TriggerTakeFirefly	1
+level1	14952	GameObjectIsActiveSaveLoad	2377	stick-c-c-c-c-c-c-c-c	1
+level1	14953	EventHelperPlayerRaycast	3229	BottleOn-c-c-c	1
+level1	14954	EventHelperPlayerRaycast	3230	BottleOn-c-c-c-c	1
+level1	14955	EventHelperPlayerRaycast	3231	BottleOn-c-c	1
+level1	14956	EventHelperPlayerRaycast	3232	BottleOn-c-c-c-c-c-c	1
+level1	14957	EventHelperPlayerRaycast	3233	BottleOn-c-c-c-c-c	1
+level1	14958	TextMeshProUITranslation	1123	Text (TMP)	1
+level1	14959	TextMeshProUITranslation	3506	Вы проиграли!	1
+level1	14962	PositionAnimation	3787	LaderMove	1
+level1	14963	GameObjectIsActiveSaveLoad	2795	stick-c-c	1
+level1	14965	EventTriggerWithMoveItem	4658	EatTrigger	1
+level1	14969	ItemOnNPCFixer	1828	ItemFixer	1
+level1	14970	GameObjectIsActiveSaveLoad	3042	ReloadDelay-c-c-c-c	1
+level1	14971	ParticleSpawnRegion	4326	SpawnFireParticle	1
+level1	14972	ParticleSpawnRegion	4325	SpawnFireParticle	1
+level1	14973	ParticleSpawnRegion	4324	SpawnFireParticle	1
+level1	14974	ParticleSpawnRegion	4322	SpawnFireParticle	1
+level1	14975	ParticleSpawnRegion	4323	SpawnFireParticle	1
+level1	14976	ParticleSpawnRegion	4320	SpawnFireParticle	1
+level1	14977	ParticleSpawnRegion	4319	SpawnFireParticle	1
+level1	14978	ParticleSpawnRegion	4318	SpawnFireParticle	1
+level1	14979	ParticleSpawnRegion	4321	SpawnFireParticle	1
+level1	14980	ParticleSpawnRegion	4315	SpawnFireParticle	1
+level1	14981	ParticleSpawnRegion	4317	SpawnFireParticle	1
+level1	14982	ParticleSpawnRegion	4316	SpawnFireParticle	1
+level1	14983	ParticleSpawnRegion	4314	SpawnFireParticle	1
+level1	14985	MovebleItem	1525	LeverPartGroup	1
+level1	14986	MovebleItem	1524	LeverPartGroup-c	1
+level1	14990	GameObjectIsActiveSaveLoad	3488	ReloadDelay-c-c	1
+level1	14991	GameObjectIsActiveSaveLoad	3487	ReloadDelay-c-c-c	1
+level1	14993	RotateFixed	1198	mixamorig:Hips	1
+level1	14994	NPCTrigger	3222	Sphere	1
+level1	14996	HelpButtonUI	2738	HelpButton (4)	1
+level1	14997	MovebleItem	1644	KeyRED	1
+level1	14999	MovebleItem	4177	Potion	1
+level1	15000	MovebleItem	4176	Potion-c	1
+level1	15001	ParticleSpawnRegion	1110	SpawnFireParticle	1
+level1	15007	MovebleItem	2644	Crowbar	1
+level1	15011	GameObjectIsActiveSaveLoad	4691	LeverOnPoint	1
+level1	15012	Trap	3840	Trap	1
+level1	15013	SensorInput	4481	CameraRotateTrigger	1
+level1	15014	InteractiveLinker	1526	door-c	1
+level1	15016	MovebleItem	5096	Brilliant (1)	1
+level1	15017	MovebleItem	5095	Brilliant	1
+level1	15018	MovebleItem	5097	Brilliant (3)	1
+level1	15019	MovebleItem	5098	Brilliant-c	1
+level1	15020	MovebleItem	5099	Brilliant (2)	1
+level1	15021	MovebleItem	5100	Brilliant-c-c	1
+level1	15022	GameObjectIsActiveSaveLoad	4554	NoHand-c-c-c	1
+level1	15025	MovebleItem	4074	Potion 11-c	1
+level1	15026	MovebleItem	4075	Potion 11	1
+level1	15028	LockerObject	2077	DoorLocker (1)	1
+level1	15029	LockerObject	2078	DoorLocker (2)	1
+level1	15030	LockerObject	2079	DoorLocker (1)	1
+level1	15031	LockerObject	2080	DoorLocker (4)	1
+level1	15032	LockerObject	2083	DoorLocker (5)	1
+level1	15033	LockerObject	2082	DoorLocker	1
+level1	15034	LockerObject	2081	DoorLocker (5)	1
+level1	15036	ParticleSpawnRegion	1640	SpawnFireParticle	1
+level1	15037	ParticleSpawnRegion	1639	SpawnFireParticle	1
+level1	15038	ParticleSpawnRegion	1641	SpawnFireParticle	1
+level1	15039	ParticleSpawnRegion	1638	SpawnFireParticle	1
+level1	15040	ParticleSpawnRegion	1633	SpawnFireParticle	1
+level1	15041	ParticleSpawnRegion	1637	SpawnFireParticle	1
+level1	15042	ParticleSpawnRegion	1635	SpawnFireParticle	1
+level1	15043	ParticleSpawnRegion	1636	SpawnFireParticle	1
+level1	15044	ParticleSpawnRegion	1634	SpawnFireParticle	1
+level1	15045	ParticleSpawnRegion	1629	SpawnFireParticle	1
+level1	15046	ParticleSpawnRegion	1632	SpawnFireParticle	1
+level1	15047	ParticleSpawnRegion	1631	SpawnFireParticle	1
+level1	15048	ParticleSpawnRegion	1630	SpawnFireParticle	1
+level1	15051	NPCViewTrigger	4327	head	1
+level1	15052	MoveItemController	1958	ItemControllerLeft	1
+level1	15053	ItemSpawnHelper	5008	DropBottle-c	1
+level1	15054	ShrekBedQuest	3985	BedQuest FION	1
+level1	15055	TextMeshProUITranslation	3837	Text (TMP)	1
+level1	15056	HelpButtonUI	3640	HelpButton (6)	1
+level1	15059	MovebleItem	3834	Bottle (2)	1
+level1	15060	MovebleItem	3833	Bottle-c	1
+level1	15061	MovebleItem	3835	Bottle-c-c-c-c-c-c	1
+level1	15062	MovebleItem	3836	Bottle-c-c-c-c-c	1
+level1	15063	MovebleItem	3824	Bottle-c-c-c	1
+level1	15064	MovebleItem	3823	Bottle-c-c-c-c-c-c-c-c-c-c-c	1
+level1	15065	MovebleItem	3826	Bottle-c-c-c-c-c-c-c	1
+level1	15066	MovebleItem	3825	Bottle-c-c-c-c-c-c-c-c-c	1
+level1	15067	MovebleItem	3828	Bottle-c-c-c-c-c-c-c-c-c-c	1
+level1	15068	MovebleItem	3827	Bottle-c-c-c-c	1
+level1	15069	MovebleItem	3832	Bottle-c-c-c-c-c-c-c-c	1
+level1	15070	MovebleItem	3831	Bottle-c-c	1
+level1	15071	MovebleItem	3829	Bottle (1)-c	1
+level1	15072	MovebleItem	3830	Bottle (1)	1
+level1	15074	HelpButtonUI	3863	HelpButton (15)	1
+level1	15075	ShrekHeadLookAtPlayerController	2011	mixamorig:Head	1
+level1	15077	MovebleItem	3920	Ice cube	1
+level1	15078	NPCTriggeredWithPlayerHandler	2917	TakeTrigger	1
+level1	15085	TextMeshProUITranslation	3774	Text (TMP)	1
+level1	15088	AngleChangeAnimator	2951	Cube.002	1
+level1	15089	LockerObject	2603	Locker	1
+level1	15091	EventHelperPlayerRaycast	2242	hand-c-c	1
+level1	15092	EventHelperPlayerRaycast	2243	hand-c-c-c-c-c-c-c	1
+level1	15093	EventHelperPlayerRaycast	2241	hand-c-c-c-c	1
+level1	15094	EventHelperPlayerRaycast	2240	hand-c-c-c-c-c-c	1
+level1	15095	EventHelperPlayerRaycast	2239	hand-c-c-c-c-c	1
+level1	15096	EventHelperPlayerRaycast	2238	hand-c	1
+level1	15097	PlayerController	2724	Player	1
+level1	15098	MovebleItem	1012	Potion 2-c	1
+level1	15099	MovebleItem	1013	Potion 2	1
+level1	15100	NPCViewTrigger	4312	Cube	1
+level1	15102	Ladder	851	LaderMove	1
+level1	15103	AngleChangerSaveHandler	4070	Cube.002-c-c-c-c-c	1
+level1	15104	AngleChangerSaveHandler	4066	Cube.002-c-c-c	1
+level1	15105	AngleChangerSaveHandler	4067	Cube.002-c-c-c-c	1
+level1	15106	AngleChangerSaveHandler	4069	Cube.002-c-c	1
+level1	15107	AngleChangerSaveHandler	4068	Cube.002-c	1
+level1	15108	AngleChangerSaveHandler	1526	door-c	1
+level1	15110	ItemListActivateHandler	4724	Brilliants	1
+level1	15114	HelpButtonUI	2084	HelpButton (13)	1
+level1	15115	TextMeshProUITranslation	1197	Text (TMP)	1
+level1	15120	NeedItemEventSaveHandler	3516	NeedLockerItems-c-c-c-c-c-c	1
+level1	15121	NeedItemEventSaveHandler	3518	NeedLockerItems	1
+level1	15122	NeedItemEventSaveHandler	3517	NeedLockerItems-c-c-c-c-c-c-c	1
+level1	15123	NeedItemEventSaveHandler	3514	NeedLockerItems-c-c-c-c-c	1
+level1	15124	NeedItemEventSaveHandler	3513	NeedLockerItems-c-c	1
+level1	15125	NeedItemEventSaveHandler	3515	NeedLockerItems-c-c-c-c	1
+level1	15126	NeedItemEventSaveHandler	3512	NeedLockerItems-c	1
+level1	15129	HelpButtonUI	3846	HelpButton (5)	1
+level1	15132	EventHelperPlayerRaycast	4070	Cube.002-c-c-c-c-c	1
+level1	15133	EventHelperPlayerRaycast	4067	Cube.002-c-c-c-c	1
+level1	15134	EventHelperPlayerRaycast	4066	Cube.002-c-c-c	1
+level1	15135	EventHelperPlayerRaycast	4069	Cube.002-c-c	1
+level1	15136	EventHelperPlayerRaycast	4068	Cube.002-c	1
+level1	15137	NPCTrigger	2634	Sphere	1
+level1	15138	NeedItemEvent	4881	NeedLockerItems-c-c-c-c-c-c-c-c	1
+level1	15142	MoveItemViewUI	4719	ItemView (4)	1
+level1	15143	AngleChangeAnimator	3875	Door	1
+level1	15148	MoveItemViewUI	4666	ItemView	1
+level1	15150	NeedItemEvent	2076	TriggerTakeFirefly	1
+level1	15151	PositionAnimationSaveHandler	5102	MetallLader-c	1
+level1	15153	SettingsPanel	3463	SettingsPanel	1
+level1	15154	FartSpawnHandler	3157	FartSpawner	1
+level1	15157	EventCycleHelper	4765	Quests	1
+level1	15159	NPCQuestController	3749	Pinocio	1
+level1	15160	GameObjectIsActiveSaveLoad	2239	hand-c-c-c-c-c	1
+level1	15161	GameObjectIsActiveSaveLoad	2240	hand-c-c-c-c-c-c	1
+level1	15162	GameObjectIsActiveSaveLoad	2238	hand-c	1
+level1	15163	GameObjectIsActiveSaveLoad	2242	hand-c-c	1
+level1	15164	GameObjectIsActiveSaveLoad	2243	hand-c-c-c-c-c-c-c	1
+level1	15165	GameObjectIsActiveSaveLoad	2241	hand-c-c-c-c	1
+level1	15167	DealogueViewUI	1809	CANVAS	1
+level1	15168	PlayerFolderController	2888	PlayerFolder	1
+level1	15169	GameObjectIsActiveSaveLoad	3317	WoodDoorBlocker	1
+level1	15170	GameObjectEventHandler	3233	BottleOn-c-c-c-c-c	1
+level1	15171	GameObjectEventHandler	3232	BottleOn-c-c-c-c-c-c	1
+level1	15172	GameObjectEventHandler	3231	BottleOn-c-c	1
+level1	15173	GameObjectEventHandler	3230	BottleOn-c-c-c-c	1
+level1	15174	GameObjectEventHandler	3229	BottleOn-c-c-c	1
+level1	15175	MovebleItem	2369	Bottle	1
+level1	15176	RotatePictures	3843	Pictures (1)	1
+level1	15178	ItemSpawnHelper	1558	DropBottle-c-c-c-c-c-c	1
+level1	15179	NPCTrigger	3995	Head	1
+level1	15181	HelpButtonUI	4195	HelpButton (16)	1
+level1	15182	TextMeshProUITranslation	4460	Text (TMP)	1
+level1	15184	EventCycleHelper	4437	ReloadDelay-c	1
+level1	15186	GameObjectIsActiveSaveLoad	1357	FireflyON-c	1
+level1	15188	DifficultViewIcon	3781	DificultPanel	1
+level1	15190	NeedItemEvent	4857	NoHand-c-c-c-c-c-c-c	1
+level1	15191	NeedItemEvent	4856	NoHand-c-c	1
+level1	15192	NeedItemEvent	4855	NoHand-c-c-c-c	1
+level1	15193	NeedItemEvent	4858	NoHand-c-c-c-c-c-c	1
+level1	15194	NeedItemEvent	4859	NoHand-c-c-c-c-c	1
+level1	15195	NeedItemEvent	4860	NoHand-c	1
+level1	15197	TextMeshProUITranslation	4702	Text (TMP)	1
+level1	15201	TextMeshProUITranslation	3159	Text (TMP)	1
+level1	15202	Trap	2433	Trap (1)	1
+level1	15203	Trap	2436	Trap (3)	1
+level1	15204	Trap	2435	Trap (2)	1
+level1	15205	Trap	2434	Trap (4)	1
+level1	15206	PositionAnimation	3610	secretDoor	1
+level1	15207	DoorObject	4096	WoodDoor	1
+level1	15209	EventWithCheckActiveItems	1910	GearBox	1
+level1	15211	HandsCraftController	3343	PlayerHands	1
+level1	15214	TextMeshProUITranslation	4566	Text (TMP)	1
+level1	15215	SetMaterialHandler	1350	IndecatorLight	1
+level1	15216	SetMaterialHandler	1349	IndecatorLight	1
+level1	15217	SetMaterialHandler	1353	IndecatorLight	1
+level1	15218	SetMaterialHandler	1351	IndecatorLight	1
+level1	15219	SetMaterialHandler	1352	IndecatorLight	1
+level1	15220	NPCController	3986	DogNPC	1
+level1	15221	GameObjectIsActiveSaveLoad	1802	NoHand	1
+level1	15222	PlayerSave	2724	Player	1
+level1	15223	GameObjectIsActiveSaveLoad	2232	Off-c	1
+level1	15224	AngleChangeAnimator	2789	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	15226	DoorObject	1109	MainDoor	1
+level1	15227	TeleportPanelDificultHandler	1336	RespawnQues	1
+level1	15228	SizeAnimation	3443	Craft	1
+level1	15229	TextMeshProUITranslation	2922	Text (TMP)	1
+level1	15230	EventHelperPlayerRaycast	3317	WoodDoorBlocker	1
+level1	15233	GameObjectIsActiveSaveLoad	3010	Изумруд	1
+level1	15234	NPCAudioController	4665	IdleFion	1
+level1	15235	MovebleItem	3153	Potion 3-c	1
+level1	15236	MovebleItem	3154	Potion 3	1
+level1	15239	NeedItemEvent	2636	Collider	1
+level1	15241	EventCycleHelper	3443	Craft	1
+level1	15242	ParticleSpawnRegion	4169	SpawnFireParticle	1
+level1	15243	ParticleSpawnRegion	4168	SpawnFireParticle	1
+level1	15244	ParticleSpawnRegion	4170	SpawnFireParticle	1
+level1	15245	ParticleSpawnRegion	4171	SpawnFireParticle	1
+level1	15246	ParticleSpawnRegion	4167	SpawnFireParticle	1
+level1	15247	ParticleSpawnRegion	4163	SpawnFireParticle	1
+level1	15248	ParticleSpawnRegion	4166	SpawnFireParticle	1
+level1	15249	ParticleSpawnRegion	4164	SpawnFireParticle	1
+level1	15250	ParticleSpawnRegion	4165	SpawnFireParticle	1
+level1	15251	ParticleSpawnRegion	4175	SpawnFireParticle	1
+level1	15252	ParticleSpawnRegion	4172	SpawnFireParticle	1
+level1	15253	ParticleSpawnRegion	4174	SpawnFireParticle	1
+level1	15254	ParticleSpawnRegion	4173	SpawnFireParticle	1
+level1	15255	NeedItemEvent	4554	NoHand-c-c-c	1
+level1	15257	HelpButtonUI	3019	HelpButton	1
+level1	15260	SoundOptionsToggle	3463	SettingsPanel	1
+level1	15261	FastMenuButtonController	1824	PauseMenu	1
+level1	15263	EventHelperPlayerRaycast	3373	hand	1
+level1	15266	HelpButtonUI	3226	HelpButton (9)	1
+level1	15268	NPCAnimationController	3377	Idle	1
+level1	15271	NPCQuestController	2569	Fion	1
+level1	15272	MovebleItem	1011	MetalLever	1
+level1	15276	GameObjectEventHandler	4765	Quests	1
+level1	15280	ScreemerboxShowHandler	2076	TriggerTakeFirefly	1
+level1	15281	GameObjectIsActiveSaveLoad	3792	WoodDoorBlocker-c-c-c-c-c	1
+level1	15282	GameObjectIsActiveSaveLoad	3793	WoodDoorBlocker-c-c-c-c	1
+level1	15283	GameObjectIsActiveSaveLoad	3794	WoodDoorBlocker-c	1
+level1	15284	GameObjectIsActiveSaveLoad	3788	WoodDoorBlocker-c-c-c-c-c-c-c	1
+level1	15285	GameObjectIsActiveSaveLoad	3789	WoodDoorBlocker-c-c	1
+level1	15286	GameObjectIsActiveSaveLoad	3790	WoodDoorBlocker-c-c-c	1
+level1	15287	GameObjectIsActiveSaveLoad	3791	WoodDoorBlocker-c-c-c-c-c-c	1
+level1	15288	ParticleSpawnRegion	970	SpawnFireParticle	1
+level1	15293	EventCycleHelper	5030	Switcher	1
+level1	15296	PlayerInteractiveRaycast	2724	Player	1
+level1	15297	NeedItemEventSaveHandler	2603	Locker	1
+level1	15299	NPCViewTrigger	3995	Head	1
+level1	15300	EventHelperPlayerRaycast	3847	Potion-c-c	1
+level1	15301	ItemSpawnHelper	3847	Potion-c-c	1
+level1	15303	EventHelperPlayerRaycast	1815	Potion 11-c-c	1
+level1	15304	ItemSpawnHelper	1815	Potion 11-c-c	1
+level1	15306	HelpButtonUI	3470	HelpButton (7)	1
+level1	15307	NeedItemEvent	2603	Locker	1
+level1	15310	NPCViewTrigger	1764	Cube (3)	1
+level1	15311	ShrekToiletQuest	2180	ТуалетКвест(SHREK)	1
+level1	15312	TextMeshProUITranslation	4289	Text (TMP)	1
+level1	15318	AngleChangerSaveHandler	2344	Cube.001-c-c	1
+level1	15319	AngleChangerSaveHandler	2345	Cube.001-c-c-c-c	1
+level1	15320	AngleChangerSaveHandler	2343	Cube.001-c-c-c-c-c-c-c-c	1
+level1	15321	AngleChangerSaveHandler	2342	Cube.001-c-c-c-c-c-c	1
+level1	15322	AngleChangerSaveHandler	2340	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	15323	AngleChangerSaveHandler	2341	Cube.001-c-c-c-c-c	1
+level1	15324	AngleChangerSaveHandler	2339	Cube.001-c-c-c	1
+level1	15325	AngleChangerSaveHandler	2350	Cube.001-c-c-c-c-c-c-c	1
+level1	15326	AngleChangerSaveHandler	2349	Cube.001-c-c-c-c-c-c-c-c-c-c-c	1
+level1	15327	AngleChangerSaveHandler	2348	Cube.001	1
+level1	15328	AngleChangerSaveHandler	2346	Cube.001-c-c-c-c-c-c-c-c-c	1
+level1	15329	AngleChangerSaveHandler	2347	Cube.001-c	1
+level1	15330	GameObjectIsActiveSaveLoad	4933	Gear2-c	1
+level1	15333	MovebleItem	3495	Rubin-c-c-c	1
+level1	15334	MovebleItem	3494	Rubin-c	1
+level1	15335	MovebleItem	3493	Rubin-c-c	1
+level1	15336	MovebleItem	3155	Potion 9-c	1
+level1	15337	MovebleItem	3156	Potion 9	1
+level1	15338	NPCAudioController	3377	Idle	1
+level1	15339	EventCycleHelper	1521	Craft	1
+level1	15343	HelpButtonUI	4311	HelpButton (8)	1
+level1	15345	EventHelperPlayerRaycast	3794	WoodDoorBlocker-c	1
+level1	15346	EventHelperPlayerRaycast	3793	WoodDoorBlocker-c-c-c-c	1
+level1	15347	EventHelperPlayerRaycast	3792	WoodDoorBlocker-c-c-c-c-c	1
+level1	15348	EventHelperPlayerRaycast	3791	WoodDoorBlocker-c-c-c-c-c-c	1
+level1	15349	EventHelperPlayerRaycast	3789	WoodDoorBlocker-c-c	1
+level1	15350	EventHelperPlayerRaycast	3790	WoodDoorBlocker-c-c-c	1
+level1	15351	EventHelperPlayerRaycast	3788	WoodDoorBlocker-c-c-c-c-c-c-c	1
+level1	15352	MovebleItem	3855	Pipe	1
+level1	15355	TextMeshProUITranslation	4563	Text (TMP)	1
+level1	15356	ParticleSpawnRegion	4668	SpawnFireParticle	1
+level1	15359	NeedItemEvent	4333	NeedLockerItems-c-c-c	1
+level1	15360	ShrekSeatQuest	1118	ShrekSeatQuest	1
+level1	15361	PlayerSave	2888	PlayerFolder	1
+level1	15362	EventHelperWithNPCTrigger	885	ShrekTrigger	1
+level1	15363	EventHelperWithNPCTrigger	886	ShrekTrigger	1
+level1	15364	EventHelperWithNPCTrigger	884	ShrekTrigger	1
+level1	15365	EventHelperWithNPCTrigger	883	ShrekTrigger	1
+level1	15366	EventHelperWithNPCTrigger	889	ShrekTrigger	1
+level1	15367	EventHelperWithNPCTrigger	888	ShrekTrigger	1
+level1	15368	EventHelperWithNPCTrigger	887	ShrekTrigger	1
+level1	15369	EventHelperWithNPCTrigger	878	ShrekTrigger	1
+level1	15370	EventHelperWithNPCTrigger	880	ShrekTrigger	1
+level1	15371	EventHelperWithNPCTrigger	882	ShrekTrigger	1
+level1	15372	EventHelperWithNPCTrigger	881	ShrekTrigger	1
+level1	15373	EventHelperWithNPCTrigger	879	ShrekTrigger	1
+level1	15376	InteractiveLinker	2343	Cube.001-c-c-c-c-c-c-c-c	1
+level1	15377	InteractiveLinker	2342	Cube.001-c-c-c-c-c-c	1
+level1	15378	InteractiveLinker	2344	Cube.001-c-c	1
+level1	15379	InteractiveLinker	2345	Cube.001-c-c-c-c	1
+level1	15380	InteractiveLinker	2339	Cube.001-c-c-c	1
+level1	15381	InteractiveLinker	2341	Cube.001-c-c-c-c-c	1
+level1	15382	InteractiveLinker	2340	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	15383	InteractiveLinker	2350	Cube.001-c-c-c-c-c-c-c	1
+level1	15384	InteractiveLinker	2348	Cube.001	1
+level1	15385	InteractiveLinker	2347	Cube.001-c	1
+level1	15386	InteractiveLinker	2346	Cube.001-c-c-c-c-c-c-c-c-c	1
+level1	15387	InteractiveLinker	2349	Cube.001-c-c-c-c-c-c-c-c-c-c-c	1
+level1	15388	SizeAnimation	1521	Craft	1
+level1	15389	GameObjectIsActiveSaveLoad	2650	hand-c-c-c	1
+level1	15390	InteractiveLinker	2593	angle	1
+level1	15392	NPCViewTrigger	4963	Cube	1
+level1	15393	EventHelperPlayerRaycast	2611	Potion 3-c-c	1
+level1	15394	ItemSpawnHelper	2611	Potion 3-c-c	1
+level1	15395	MovebleItem	3158	Удочка С веревкой магнит	1
+level1	15397	GameObjectIsActiveSaveLoad	4580	Циркон	1
+level1	15400	GameObjectIsActiveSaveLoad	2646	Rubin	1
+level1	15403	EventTriggerWithMoveItem	2227	Trigger	1
+level1	15406	EventHelperPlayerRaycast	2131	door	1
+level1	15409	NPCViewTrigger	2601	Cube (1)	1
+level1	15412	EventHelperPlayerRaycast	4127	Potion 10-c-c	1
+level1	15413	ItemSpawnHelper	4127	Potion 10-c-c	1
+level1	15414	MovebleItem	3508	BeeSpray	1
+level1	15415	ItemEnterExitTrigger	1794	ItemTrigger	1
+level1	15417	NPCViewTrigger	3708	Cube (3)	1
+level1	15420	MoveItemViewUI	3620	ItemView (1)	1
+level1	15423	RotatePictures	3992	Pictures	1
+level1	15424	AngleChangeAnimator	4070	Cube.002-c-c-c-c-c	1
+level1	15425	AngleChangeAnimator	4068	Cube.002-c	1
+level1	15426	AngleChangeAnimator	4069	Cube.002-c-c	1
+level1	15427	AngleChangeAnimator	4066	Cube.002-c-c-c	1
+level1	15428	AngleChangeAnimator	4067	Cube.002-c-c-c-c	1
+level1	15431	MovebleItem	3861	Сапфир-c-c	1
+level1	15432	MovebleItem	3860	Сапфир-c	1
+level1	15433	MovebleItem	3859	Сапфир-c-c-c	1
+level1	15435	DoorObject	4114	WoodDoor2	1
+level1	15436	AngleChangerSaveHandler	3177	Handler-c-c-c	1
+level1	15438	MovebleItem	4581	Клей	1
+level1	15439	MovebleItem	4358	Potion 6-c	1
+level1	15440	MovebleItem	4359	Potion 6	1
+level1	15443	NPCTrigger	2959	Sphere	1
+level1	15444	MovebleItem	3337	KeyGREEN	1
+level1	15445	MovebleItem	3336	KeyBlue	1
+level1	15446	MovebleItem	3339	KeyPURPLE	1
+level1	15447	MovebleItem	3338	KeyYELLOW	1
+level1	15448	EventHelperPlayerRaycast	3174	Potion 4-c-c	1
+level1	15449	ItemSpawnHelper	3174	Potion 4-c-c	1
+level1	15450	AngleChangeAnimator	4220	Door2	1
+level1	15451	AngleChangeAnimator	4218	Door2	1
+level1	15452	AngleChangeAnimator	4219	Door2	1
+level1	15453	AngleChangeAnimator	4217	Door2	1
+level1	15455	MovebleItem	4286	BottleWithFly-c-c-c-c-c	1
+level1	15456	MovebleItem	4285	BottleWithFly-c-c-c-c	1
+level1	15457	MovebleItem	4284	BottleWithFly-c-c-c-c-c-c	1
+level1	15458	MovebleItem	4282	BottleWithFly-c-c-c	1
+level1	15459	MovebleItem	4283	BottleWithFly-c	1
+level1	15460	MovebleItem	4281	BottleWithFly-c-c	1
+level1	15461	MovebleItem	4280	BottleWithFly-c-c-c-c-c-c-c-c-c	1
+level1	15462	MovebleItem	4279	BottleWithFly	1
+level1	15463	MovebleItem	4278	BottleWithFly-c-c-c-c-c-c-c-c	1
+level1	15464	MovebleItem	4277	BottleWithFly-c-c-c-c-c-c-c	1
+level1	15465	NeedItemEventSaveHandler	4333	NeedLockerItems-c-c-c	1
+level1	15467	PositionAnimation	851	LaderMove	1
+level1	15470	AngleChangerSaveHandler	2951	Cube.002	1
+level1	15471	InteractiveView	1765	InteractiveView	1
+level1	15475	Ladder	3787	LaderMove	1
+level1	15476	MovebleItem	3368	RockWithBrilliant	1
+level1	15477	NPCController	4042	Shrek	1
+level1	15479	MoveItemController	3471	ItemControllerRight	1
+level1	15482	Flytrap	5244	Flytrap	1
+level1	15483	AngleChangeAnimator	2295	Door1	1
+level1	15484	HelpButtonUI	1580	HelpButton (2)	1
+level1	15486	GameObjectIsActiveSaveLoad	3178	Active-c	1
+level1	15489	EventHelperPlayerRaycast	2985	Potion 9-c-c	1
+level1	15490	ItemSpawnHelper	2985	Potion 9-c-c	1
+level1	15493	RotatePictures	3176	Pictures (3)	1
+level1	15494	TextMeshProUITranslation	5101	Text (TMP)	1
+level1	15495	NPCTrigger	1628	Trigger	1
+level1	15496	PlayerAudioController	3775	AudioController	1
+level1	15497	PlayerTriggerEventHelper	2076	TriggerTakeFirefly	1
+level1	15498	AngleChangeAnimator	4691	LeverOnPoint	1
+level1	15499	GameObjectEventHandler	2130	CanvasBalckPlayer	1
+level1	15500	GameObjectIsActiveSaveLoad	2376	FireflyON-c-c-c	1
+level1	15501	GameObjectIsActiveSaveLoad	2375	FireflyON-c-c	1
+level1	15503	AngleChangeAnimator	1147	PipeVentel	1
+level1	15504	EventHelperPlayerRaycast	1147	PipeVentel	1
+level1	15505	GameObjectIsActiveSaveLoad	1147	PipeVentel	1
+level1	15506	TextMeshProUITranslation	1918	Text (TMP)	1
+level1	15507	HelpButtonUI	2728	HelpButton (11)	1
+level1	15511	EventCycleHelper	3488	ReloadDelay-c-c	1
+level1	15512	EventCycleHelper	3487	ReloadDelay-c-c-c	1
+level1	15513	PlayerCollider	4044	Trigger	1
+level1	15515	TextMeshProUITranslation	1182	Text (TMP) (1)	1
+level1	15517	TextMeshProUITranslation	3497	Text (TMP) (1)	1
+level1	15519	TextMeshProUITranslation	3991	Text (TMP)	1
+level1	15520	TextMeshProUITranslation	3650	Text (TMP)	1
+level1	15522	DealoguePushHelper	4658	EatTrigger	1
+level1	15523	EventHelperPlayerRaycast	2737	SwitcherHand	1
+level1	15524	EventHelperWithNPCTrigger	4031	ShrekTrigger	1
+level1	15526	TextMeshProUITranslation	3131	Text (TMP)	1
+level1	15527	GameObjectIsActiveSaveLoad	5090	SetGear2Trigger	1
+level1	15528	EventCycleHelper	1910	GearBox	1
+level1	15529	AngleChangerSaveHandler	5086	Ventel	1
+level1	15531	MovebleItem	977	CraftLever	1
+level1	15533	UniversalFadeScript	4664	black	1
+level1	15535	AngleChangeAnimator	2541	SafeDoor	1
+level1	15536	AngleChangeAnimator	2761	WoodDoor2-c	1
+level1	15537	AngleChangeAnimator	2762	WoodDoor2-c-c	1
+level1	15538	EventHelperPlayerRaycast	1831	BottleOn-c	1
+level1	15539	EventHelperPlayerRaycast	3391	Potion 5-c-c	1
+level1	15540	ItemSpawnHelper	3391	Potion 5-c-c	1
+level1	15543	NPCViewTrigger	1250	Cube (1)	1
+level1	15546	MovebleItem	4247	Magnet	1
+level1	15547	AngleChangeAnimator	3373	hand	1
+level1	15549	AngleChangerSaveHandler	4546	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	15550	AngleChangerSaveHandler	4547	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	15551	AngleChangerSaveHandler	4544	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	15552	AngleChangerSaveHandler	4545	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	15553	AngleChangerSaveHandler	4548	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	15554	AngleChangeAnimator	1526	door-c	1
+level1	15555	PlayerTriggerEventHelper	2227	Trigger	1
+level1	15557	ItemSpawnHelper	1348	SpawnClearBottle	1
+level1	15559	NPCAudioController	1827	Run	1
+level1	15562	NPCTriggeredWithPlayerHandler	3390	TakeTrigger	1
+level1	15563	MovebleItem	3065	GoldRing-c	1
+level1	15566	PlayerInputModule	2724	Player	1
+level1	15569	ParticleSpawnRegion	4457	SpawnFireParticle	1
+level1	15571	NPCViewTrigger	1971	Cube (2)	1
+level1	15572	TextMeshProUITranslation	3706	Text (TMP)	1
+level1	15574	GameObjectIsActiveSaveLoad	1831	BottleOn-c	1
+level1	15577	ScaleFixed	2134	mixamorig:LeftArm	1
+level1	15578	RotateFixed	3106	mixamorig:Neck	1
+level1	15582	FloatingJoystick	4889	Floating Joystick	1
+level1	15584	TextMeshProUITranslation	2784	Text (TMP) (1)	1
+level1	15587	DoorObject	2913	Door	1
+level1	15588	HelpButtonUI	3018	HelpButton (17)	1
+level1	15590	NPCViewTrigger	1889	Cube (2)	1
+level1	15591	InteractiveLinker	2541	SafeDoor	1
+level1	15593	RotateFixed	3064	mixamorig:Spine1	1
+level1	15594	EventHelperPlayerRaycast	2963	2_low.001	1
+level1	15595	MovebleItem	4728	Potion 8	1
+level1	15596	MovebleItem	4727	Potion 8-c	1
+level1	15597	HelpButtonUI	3162	HelpButton (14)	1
+level1	15599	EventHelperPlayerRaycast	995	Potion 8-c-c	1
+level1	15600	ItemSpawnHelper	995	Potion 8-c-c	1
+level1	15602	InteractiveLinker	4073	door	1
+level1	15608	NeedItemEventSaveHandler	4881	NeedLockerItems-c-c-c-c-c-c-c-c	1
+level1	15610	AngleChangerSaveHandler	2761	WoodDoor2-c	1
+level1	15611	AngleChangerSaveHandler	2762	WoodDoor2-c-c	1
+level1	15612	GasBaker	5189	Baker	1
+level1	15614	EventHelperPlayerRaycast	4755	Potion 6-c-c	1
+level1	15615	ItemSpawnHelper	4755	Potion 6-c-c	1
+level1	15618	NPCViewTrigger	2634	Sphere	1
+level1	15619	NeedItemEvent	3516	NeedLockerItems-c-c-c-c-c-c	1
+level1	15620	NeedItemEvent	3518	NeedLockerItems	1
+level1	15621	NeedItemEvent	3517	NeedLockerItems-c-c-c-c-c-c-c	1
+level1	15622	NeedItemEvent	3515	NeedLockerItems-c-c-c-c	1
+level1	15623	NeedItemEvent	3514	NeedLockerItems-c-c-c-c-c	1
+level1	15624	NeedItemEvent	3513	NeedLockerItems-c-c	1
+level1	15625	NeedItemEvent	3512	NeedLockerItems-c	1
+level1	15631	EventHelperPlayerRaycast	3639	Buzdolabı_Kapak	1
+level1	15632	AngleChangeAnimator	3639	Buzdolabı_Kapak	1
+level1	15633	AngleChangerSaveHandler	3872	Handler-c-c-c-c-c-c	1
+level1	15634	AngleChangerSaveHandler	3871	Handler-c-c	1
+level1	15635	AngleChangerSaveHandler	3870	Handler (1)	1
+level1	15636	AngleChangerSaveHandler	3869	Handler-c-c-c-c	1
+level1	15637	AngleChangerSaveHandler	3868	Handler-c-c-c-c-c	1
+level1	15638	AngleChangerSaveHandler	3867	Handler-c	1
+level1	15639	EventHelperPlayerRaycast	2887	Potion 7-c-c	1
+level1	15640	ItemSpawnHelper	2887	Potion 7-c-c	1
+level1	15641	InteractiveLinker	2762	WoodDoor2-c-c	1
+level1	15642	InteractiveLinker	2761	WoodDoor2-c	1
+level1	15648	NeedItemEvent	4899	BottleTrigger	1
+level1	15649	NeedItemEvent	4897	BottleTrigger	1
+level1	15650	NeedItemEvent	4898	BottleTrigger	1
+level1	15651	NeedItemEvent	4900	BottleTrigger	1
+level1	15652	NeedItemEvent	4901	BottleTrigger	1
+level1	15653	NPCViewTrigger	1425	Cube (4)	1
+level1	15656	NPCAnimationController	4665	IdleFion	1
+level1	15657	EventHelperWithNPCTrigger	1857	ShrekTrigger	1
+level1	15661	MovebleItem	2826	GoldRing	1
+level1	15662	EventHelperPlayerRaycast	4548	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	15663	EventHelperPlayerRaycast	4546	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	15664	EventHelperPlayerRaycast	4547	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	15665	EventHelperPlayerRaycast	4545	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	15666	EventHelperPlayerRaycast	4544	Cube.001-c-c-c-c-c-c-c-c-c-c-c-c-c-c	1
+level1	15669	AngleChangeAnimator	5242	Cube.001-c-c-c-c-c-c-c-c-c-c	1
+level1	15671	EventHelperPlayerRaycast	1610	Potion 2-c-c	1
+level1	15672	ItemSpawnHelper	1610	Potion 2-c-c	1
+level1	15673	EventHelperPlayerRaycast	5237	Potion 1-c-c	1
+level1	15674	ItemSpawnHelper	5237	Potion 1-c-c	1
